@@ -1,0 +1,21 @@
+cell,model,stage,design,sketch,prompts_available,max_rollouts_per_prompt,budgets,budgets_interior,median_best_rollouts_interior,min_best_rollouts_interior,max_best_rollouts_interior
+big_q06_base_breadthfull,Qwen3-0.6B,base,breadth,per-group,256,256,32,10,28,16,128
+big_q06_l200_breadthfull,Qwen3-0.6B,step 200,breadth,per-group,256,256,32,14,16,8,32
+big_q17_base_breadthfull,Qwen3-1.7B,base,breadth,per-group,256,256,32,13,24,16,24
+big_q17_l200_breadthfull,Qwen3-1.7B,step 200,breadth,per-group,256,256,32,16,12,8,16
+big_q4b_base_breadthfull,Qwen3-4B,base,breadth,per-group,256,256,32,16,16,12,24
+big_q4b_l200_breadthfull,Qwen3-4B,step 200,breadth,per-group,256,256,32,16,14,12,32
+big_q06_base_p1full,Qwen3-0.6B,base,depth,per-group,16,1024,26,3,384,256,384
+big_q06_e20_p1full,Qwen3-0.6B,step 20,depth,per-group,16,1024,26,1,16,16,16
+big_q06_l200_p1full,Qwen3-0.6B,step 200,depth,per-group,16,1024,26,2,10,8,12
+big_q17_base_p1full,Qwen3-1.7B,base,depth,per-group,16,1024,26,1,48,48,48
+big_q17_e20_p1full,Qwen3-1.7B,step 20,depth,per-group,16,1024,26,2,24,16,32
+big_q17_l200_p1full,Qwen3-1.7B,step 200,depth,per-group,16,1024,26,3,12,8,16
+big_q4b_base_p1full,Qwen3-4B,base,depth,per-group,16,1024,26,1,16,16,16
+big_q4b_e20_p1full,Qwen3-4B,step 20,depth,per-group,16,1024,26,4,14,8,16
+big_q4b_l200_p1full,Qwen3-4B,step 200,depth,per-group,16,1024,26,2,14,12,16
+big_l8b_base_p1full,Llama-3.1-8B,base,depth,per-group,16,1024,26,2,24,16,32
+big_l8b_e20_p1full,Llama-3.1-8B,step 20,depth,per-group,16,1024,26,0,,,
+big_l8b_l90_p1full,Llama-3.1-8B,step 90,depth,per-group,16,1024,26,2,28,24,32
+big_l8b_base_breadth,Llama-3.1-8B,base,breadth,flat D=4096,256,256,32,13,16,12,24
+big_l8b_l90_breadth,Llama-3.1-8B,step 90,breadth,flat D=4096,256,256,32,16,16,4,32

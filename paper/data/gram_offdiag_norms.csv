@@ -1,0 +1,8 @@
+cell,offdiag_fro_norm_exact,n_trajectories,param_groups,rms_abs_cos_exact
+gram0p6b_run1,2.82650,64,31,0.04451
+gram0p6b_e20_run1,11.51308,64,31,0.18131
+gram0p6b_l200_run1,2.22445,64,31,0.03503
+gram1p7b_l200_run1,2.70422,64,31,0.04259
+gram4b_base_run1,3.81163,64,39,0.06003
+gram4b_l200_run2,2.06112,64,39,0.03246
+gram8b_l90_run1,0.98704,32,35,0.03134

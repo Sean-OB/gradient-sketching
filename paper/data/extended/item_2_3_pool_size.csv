@@ -1,0 +1,17 @@
+cell,subpool,rollouts,median_Bq_inf,share_unresolved_or_no_estimand,no_estimand_on_subpool,spearman_logB_vs_full,n_both_resolved
+llama-3.1-8b-instruct_base_breadth,half,256,2767.32,0.158416,7,0.912951,165
+llama-3.1-8b-instruct_base_breadth,quarter,128,2995.89,0.227723,14,0.838226,149
+llama-3.1-8b-instruct_step90_breadth,half,256,1495.41,0.194245,10,0.912197,110
+llama-3.1-8b-instruct_step90_breadth,quarter,128,2130.08,0.352518,25,0.792575,88
+qwen3-0.6b_base_breadth,half,512,82441.3,0.382353,27,0.678912,88
+qwen3-0.6b_base_breadth,quarter,256,inf,0.535294,52,0.60526,66
+qwen3-0.6b_step200_breadth,half,512,4336.46,0.194444,16,0.911917,136
+qwen3-0.6b_step200_breadth,quarter,256,4850.44,0.294444,25,0.834955,122
+qwen3-1.7b_base_breadth,half,512,4567.53,0.224299,10,0.807308,164
+qwen3-1.7b_base_breadth,quarter,256,6141.99,0.35514,23,0.563287,133
+qwen3-1.7b_step200_breadth,half,512,758.669,0.178571,13,0.964455,159
+qwen3-1.7b_step200_breadth,quarter,256,1046.05,0.219388,24,0.888293,149
+qwen3-4b_base_breadth,half,1024,1540.35,0.0711111,7,0.960438,208
+qwen3-4b_base_breadth,quarter,512,1622.09,0.115556,15,0.905208,198
+qwen3-4b_step200_breadth,half,1024,1342.56,0.115183,7,0.968341,165
+qwen3-4b_step200_breadth,quarter,512,1654.67,0.157068,18,0.946653,159

@@ -1,0 +1,33 @@
+cell,quantity,published,reproduced,difference
+qwen3-0.6b_base_breadth,"Table 8 median B_q (resolved only, as published)",13898,13896.8,-8.4022e-05
+qwen3-0.6b_base_breadth,Table 8 live prompts,170,170,
+qwen3-0.6b_base_breadth,Table 16 GRPO split-half,0.75916,0.75916,4.86202e-07
+qwen3-0.6b_base_breadth,Table 17 GRPO vs pass@8,0.99677,0.996774,3.82239e-06
+qwen3-0.6b_step200_breadth,"Table 8 median B_q (resolved only, as published)",2494,2493.94,-2.40428e-05
+qwen3-0.6b_step200_breadth,Table 8 live prompts,180,180,
+qwen3-0.6b_step200_breadth,Table 16 GRPO split-half,0.43197,0.431966,-4.46547e-06
+qwen3-0.6b_step200_breadth,Table 17 GRPO vs pass@8,0.37895,0.378945,-4.55537e-06
+qwen3-1.7b_base_breadth,"Table 8 median B_q (resolved only, as published)",3608,3608.4,0.000109575
+qwen3-1.7b_base_breadth,Table 8 live prompts,214,214,
+qwen3-1.7b_base_breadth,Table 16 GRPO split-half,0.92373,0.923728,-2.43267e-06
+qwen3-1.7b_base_breadth,Table 17 GRPO vs pass@8,0.97725,0.97725,3.95136e-07
+qwen3-1.7b_step200_breadth,"Table 8 median B_q (resolved only, as published)",718,717.697,-0.000421774
+qwen3-1.7b_step200_breadth,Table 8 live prompts,196,196,
+qwen3-1.7b_step200_breadth,Table 16 GRPO split-half,0.64017,0.640172,1.86055e-06
+qwen3-1.7b_step200_breadth,Table 17 GRPO vs pass@8,0.4144,0.414401,7.23126e-07
+qwen3-4b_base_breadth,"Table 8 median B_q (resolved only, as published)",1526,1525.68,-0.000212871
+qwen3-4b_base_breadth,Table 8 live prompts,225,225,
+qwen3-4b_base_breadth,Table 16 GRPO split-half,0.97381,0.973808,-1.92284e-06
+qwen3-4b_base_breadth,Table 17 GRPO vs pass@8,0.97442,0.974415,-4.76321e-06
+qwen3-4b_step200_breadth,"Table 8 median B_q (resolved only, as published)",1236,1236.35,0.000279927
+qwen3-4b_step200_breadth,Table 8 live prompts,191,191,
+qwen3-4b_step200_breadth,Table 16 GRPO split-half,0.77614,0.776137,-2.96004e-06
+qwen3-4b_step200_breadth,Table 17 GRPO vs pass@8,0.36196,0.36196,2.64178e-07
+llama-3.1-8b-instruct_base_breadth,"Table 8 median B_q (resolved only, as published)",2572,2571.56,-0.000169244
+llama-3.1-8b-instruct_base_breadth,Table 8 live prompts,202,202,
+llama-3.1-8b-instruct_base_breadth,Table 16 GRPO split-half,0.82675,0.826754,3.77127e-06
+llama-3.1-8b-instruct_base_breadth,Table 17 GRPO vs pass@8,0.89646,0.89646,2.92018e-07
+llama-3.1-8b-instruct_step90_breadth,"Table 8 median B_q (resolved only, as published)",1011,1011.04,3.82643e-05
+llama-3.1-8b-instruct_step90_breadth,Table 8 live prompts,139,139,
+llama-3.1-8b-instruct_step90_breadth,Table 16 GRPO split-half,0.32736,0.327357,-2.68604e-06
+llama-3.1-8b-instruct_step90_breadth,Table 17 GRPO vs pass@8,0.51468,0.514675,-4.55414e-06

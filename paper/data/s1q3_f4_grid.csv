@@ -1,0 +1,81 @@
+cell,target_a,target_b,cosine
+big_q06_base_breadth_d1024,GRPO,GRPO positives,0.99245
+big_q06_base_breadth_d1024,GRPO,GRPO negatives,0.33911
+big_q06_base_breadth_d1024,GRPO,pass@2,0.99993
+big_q06_base_breadth_d1024,GRPO,all@2,0.96235
+big_q06_base_breadth_d1024,GRPO positives,GRPO negatives,0.22113
+big_q06_base_breadth_d1024,GRPO positives,pass@2,0.99251
+big_q06_base_breadth_d1024,GRPO positives,all@2,0.95195
+big_q06_base_breadth_d1024,GRPO negatives,pass@2,0.33804
+big_q06_base_breadth_d1024,GRPO negatives,all@2,0.35037
+big_q06_base_breadth_d1024,pass@2,all@2,0.95908
+big_q06_l200_breadth_d1024,GRPO,GRPO positives,0.75151
+big_q06_l200_breadth_d1024,GRPO,GRPO negatives,0.78038
+big_q06_l200_breadth_d1024,GRPO,pass@2,0.85338
+big_q06_l200_breadth_d1024,GRPO,all@2,0.85602
+big_q06_l200_breadth_d1024,GRPO positives,GRPO negatives,0.17394
+big_q06_l200_breadth_d1024,GRPO positives,pass@2,0.88367
+big_q06_l200_breadth_d1024,GRPO positives,all@2,0.40299
+big_q06_l200_breadth_d1024,GRPO negatives,pass@2,0.43626
+big_q06_l200_breadth_d1024,GRPO negatives,all@2,0.89581
+big_q06_l200_breadth_d1024,pass@2,all@2,0.46104
+big_q17_base_breadth_d1024,GRPO,GRPO positives,0.99268
+big_q17_base_breadth_d1024,GRPO,GRPO negatives,0.82103
+big_q17_base_breadth_d1024,GRPO,pass@2,0.99912
+big_q17_base_breadth_d1024,GRPO,all@2,0.97429
+big_q17_base_breadth_d1024,GRPO positives,GRPO negatives,0.74605
+big_q17_base_breadth_d1024,GRPO positives,pass@2,0.99460
+big_q17_base_breadth_d1024,GRPO positives,all@2,0.95213
+big_q17_base_breadth_d1024,GRPO negatives,pass@2,0.80705
+big_q17_base_breadth_d1024,GRPO negatives,all@2,0.87095
+big_q17_base_breadth_d1024,pass@2,all@2,0.96396
+big_q17_l200_breadth_d1024,GRPO,GRPO positives,0.81174
+big_q17_l200_breadth_d1024,GRPO,GRPO negatives,0.84506
+big_q17_l200_breadth_d1024,GRPO,pass@2,0.87211
+big_q17_l200_breadth_d1024,GRPO,all@2,0.88281
+big_q17_l200_breadth_d1024,GRPO positives,GRPO negatives,0.37371
+big_q17_l200_breadth_d1024,GRPO positives,pass@2,0.92303
+big_q17_l200_breadth_d1024,GRPO positives,all@2,0.51013
+big_q17_l200_breadth_d1024,GRPO negatives,pass@2,0.54006
+big_q17_l200_breadth_d1024,GRPO negatives,all@2,0.93507
+big_q17_l200_breadth_d1024,pass@2,all@2,0.54007
+big_q4b_base_breadth_d2048,GRPO,GRPO positives,0.99602
+big_q4b_base_breadth_d2048,GRPO,GRPO negatives,0.96154
+big_q4b_base_breadth_d2048,GRPO,pass@2,0.99906
+big_q4b_base_breadth_d2048,GRPO,all@2,0.99166
+big_q4b_base_breadth_d2048,GRPO positives,GRPO negatives,0.93322
+big_q4b_base_breadth_d2048,GRPO positives,pass@2,0.99737
+big_q4b_base_breadth_d2048,GRPO positives,all@2,0.98090
+big_q4b_base_breadth_d2048,GRPO negatives,pass@2,0.95359
+big_q4b_base_breadth_d2048,GRPO negatives,all@2,0.97449
+big_q4b_base_breadth_d2048,pass@2,all@2,0.98514
+big_q4b_l200_breadth_d2048,GRPO,GRPO positives,0.82546
+big_q4b_l200_breadth_d2048,GRPO,GRPO negatives,0.90535
+big_q4b_l200_breadth_d2048,GRPO,pass@2,0.86959
+big_q4b_l200_breadth_d2048,GRPO,all@2,0.92649
+big_q4b_l200_breadth_d2048,GRPO positives,GRPO negatives,0.50764
+big_q4b_l200_breadth_d2048,GRPO positives,pass@2,0.95335
+big_q4b_l200_breadth_d2048,GRPO positives,all@2,0.58528
+big_q4b_l200_breadth_d2048,GRPO negatives,pass@2,0.61008
+big_q4b_l200_breadth_d2048,GRPO negatives,all@2,0.97385
+big_q4b_l200_breadth_d2048,pass@2,all@2,0.61985
+big_l8b_base_breadth,GRPO,GRPO positives,0.93694
+big_l8b_base_breadth,GRPO,GRPO negatives,0.83034
+big_l8b_base_breadth,GRPO,pass@2,0.99288
+big_l8b_base_breadth,GRPO,all@2,0.97582
+big_l8b_base_breadth,GRPO positives,GRPO negatives,0.58323
+big_l8b_base_breadth,GRPO positives,pass@2,0.94433
+big_l8b_base_breadth,GRPO positives,all@2,0.88850
+big_l8b_base_breadth,GRPO negatives,pass@2,0.80202
+big_l8b_base_breadth,GRPO negatives,all@2,0.85138
+big_l8b_base_breadth,pass@2,all@2,0.94285
+big_l8b_l90_breadth,GRPO,GRPO positives,0.82011
+big_l8b_l90_breadth,GRPO,GRPO negatives,0.74242
+big_l8b_l90_breadth,GRPO,pass@2,0.88544
+big_l8b_l90_breadth,GRPO,all@2,0.82644
+big_l8b_l90_breadth,GRPO positives,GRPO negatives,0.22553
+big_l8b_l90_breadth,GRPO positives,pass@2,0.92846
+big_l8b_l90_breadth,GRPO positives,all@2,0.43270
+big_l8b_l90_breadth,GRPO negatives,pass@2,0.42052
+big_l8b_l90_breadth,GRPO negatives,all@2,0.90050
+big_l8b_l90_breadth,pass@2,all@2,0.47009

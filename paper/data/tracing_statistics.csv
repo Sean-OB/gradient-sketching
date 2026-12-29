@@ -1,0 +1,6 @@
+run,label,steps,R,R_predicted_from_B,alpha,farthest_over_end
+grid_grpo_4b,"Qwen3-4B, online GRPO",1575,4.5235,4.63,0.5861,1.1610
+grid_posonly_4b,"Qwen3-4B, online positives only",1575,4.2694,5.22,0.7208,1.2021
+grid_offsft_4b,"Qwen3-4B, offline positives only",1575,4.4794,--,0.4358,1.1786
+long_0p6b,"Qwen3-0.6B, online GRPO",1600,4.4401,4.76,0.5259,1.2156
+long_1p7b,"Qwen3-1.7B, online GRPO",1600,4.6769,4.55,0.6194,1.2015

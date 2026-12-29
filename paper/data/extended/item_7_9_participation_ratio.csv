@@ -1,0 +1,9 @@
+trace,steps_after_warmup,sketch_width,PR_raw,PR_sketch_corrected
+qwen3-0.6b_grpo_online,1440,4096,984.253,1295.28
+qwen3-1.7b_grpo_online,1440,4096,902.105,1156.66
+qwen3-1.7b_sft_teacher,1440,4096,174.932,182.73
+qwen3-1.7b_sft_tulu,1440,4096,949.297,1235.42
+qwen3-4b_grpo_offline,1415,4096,32.0923,32.3455
+qwen3-4b_grpo_online,1415,4096,709.451,857.871
+qwen3-4b_positives_offline,1415,4096,450.529,506.156
+qwen3-4b_positives_online,1415,4096,528.371,606.542

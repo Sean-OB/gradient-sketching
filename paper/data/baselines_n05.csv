@@ -1,0 +1,169 @@
+cell,convention,estimator,b_star_rollouts,kind,median_A_at_512,prompts_with_value_at_512
+big_q06_base_p1,a_cond,grpo,,not estimable,0.0424,7
+big_q06_base_p1,a_cond,minvar,,not estimable,0.0422,7
+big_q06_base_p1,a_cond,fixedv:0,,not estimable,0.0404,7
+big_q06_base_p1,a_cond,fixedv:0.25,,not estimable,0.0056,7
+big_q06_base_p1,a_cond,fixedv:0.5,,not estimable,0.0052,7
+big_q06_base_p1,a_cond,fixedv:0.75,,not estimable,0.0050,7
+big_q06_base_p1,a_cond,fixedv:1,,not estimable,0.0050,7
+big_q06_e20_p1,a_cond,grpo,505.0,measured,0.5020,12
+big_q06_e20_p1,a_cond,minvar,480.0,measured,0.5093,12
+big_q06_e20_p1,a_cond,fixedv:0,3063.3,extrapolated,0.3515,12
+big_q06_e20_p1,a_cond,fixedv:0.25,1084.1,extrapolated,0.4285,12
+big_q06_e20_p1,a_cond,fixedv:0.5,2980.4,extrapolated,0.3265,12
+big_q06_e20_p1,a_cond,fixedv:0.75,6235.8,extrapolated,0.2566,12
+big_q06_e20_p1,a_cond,fixedv:1,10479.9,extrapolated beyond cap,0.2107,12
+big_q06_l200_p1,a_cond,grpo,23285.0,extrapolated beyond cap,0.2065,11
+big_q06_l200_p1,a_cond,minvar,39453.2,extrapolated beyond cap,0.2065,11
+big_q06_l200_p1,a_cond,fixedv:0,88861.3,extrapolated beyond cap,0.1712,11
+big_q06_l200_p1,a_cond,fixedv:0.25,1832033025.6,extrapolated beyond cap,0.0826,11
+big_q06_l200_p1,a_cond,fixedv:0.5,29961427410.0,extrapolated beyond cap,0.0519,11
+big_q06_l200_p1,a_cond,fixedv:0.75,,not estimable,0.0399,11
+big_q06_l200_p1,a_cond,fixedv:1,71233.1,extrapolated beyond cap,0.0801,11
+big_q17_base_p1,a_cond,grpo,2336595.1,extrapolated beyond cap,0.1402,12
+big_q17_base_p1,a_cond,minvar,5207034.1,extrapolated beyond cap,0.1416,12
+big_q17_base_p1,a_cond,fixedv:0,6409379.4,extrapolated beyond cap,0.1422,12
+big_q17_base_p1,a_cond,fixedv:0.25,29961427410.0,extrapolated beyond cap,0.0424,12
+big_q17_base_p1,a_cond,fixedv:0.5,29961427410.0,extrapolated beyond cap,0.0264,12
+big_q17_base_p1,a_cond,fixedv:0.75,,not estimable,0.0225,12
+big_q17_base_p1,a_cond,fixedv:1,,not estimable,0.0174,12
+big_q17_e20_p1,a_cond,grpo,557.9,extrapolated,0.4891,13
+big_q17_e20_p1,a_cond,minvar,553.4,extrapolated,0.4887,13
+big_q17_e20_p1,a_cond,fixedv:0,1827.3,extrapolated,0.3373,13
+big_q17_e20_p1,a_cond,fixedv:0.25,927.7,extrapolated,0.4206,13
+big_q17_e20_p1,a_cond,fixedv:0.5,1464.1,extrapolated,0.3751,13
+big_q17_e20_p1,a_cond,fixedv:0.75,845.3,extrapolated,0.4307,13
+big_q17_e20_p1,a_cond,fixedv:1,1334.1,extrapolated,0.3697,13
+big_q17_l200_p1,a_cond,grpo,1624.8,extrapolated,0.3862,11
+big_q17_l200_p1,a_cond,minvar,1602.4,extrapolated,0.3850,11
+big_q17_l200_p1,a_cond,fixedv:0,1529.6,extrapolated,0.3717,11
+big_q17_l200_p1,a_cond,fixedv:0.25,1797.7,extrapolated,0.3550,11
+big_q17_l200_p1,a_cond,fixedv:0.5,5697.6,extrapolated,0.2532,11
+big_q17_l200_p1,a_cond,fixedv:0.75,17644.7,extrapolated beyond cap,0.2034,11
+big_q17_l200_p1,a_cond,fixedv:1,7128.6,extrapolated,0.2035,11
+big_q4b_base_p1,a_cond,grpo,6266.9,extrapolated,0.2725,11
+big_q4b_base_p1,a_cond,minvar,9815.0,extrapolated,0.2724,11
+big_q4b_base_p1,a_cond,fixedv:0,20812.1,extrapolated beyond cap,0.2445,11
+big_q4b_base_p1,a_cond,fixedv:0.25,30422.6,extrapolated beyond cap,0.2118,11
+big_q4b_base_p1,a_cond,fixedv:0.5,164865.4,extrapolated beyond cap,0.1479,11
+big_q4b_base_p1,a_cond,fixedv:0.75,253904.8,extrapolated beyond cap,0.1048,11
+big_q4b_base_p1,a_cond,fixedv:1,298669.4,extrapolated beyond cap,0.0793,11
+big_q4b_e20_p1,a_cond,grpo,1320.0,extrapolated,0.4205,12
+big_q4b_e20_p1,a_cond,minvar,1338.1,extrapolated,0.4204,12
+big_q4b_e20_p1,a_cond,fixedv:0,3165.0,extrapolated,0.2875,12
+big_q4b_e20_p1,a_cond,fixedv:0.25,34881.4,extrapolated beyond cap,0.2428,12
+big_q4b_e20_p1,a_cond,fixedv:0.5,16638.1,extrapolated beyond cap,0.2535,12
+big_q4b_e20_p1,a_cond,fixedv:0.75,61077.8,extrapolated beyond cap,0.1892,12
+big_q4b_e20_p1,a_cond,fixedv:1,56276.7,extrapolated beyond cap,0.2025,12
+big_q4b_l200_p1,a_cond,grpo,1563.7,extrapolated,0.3867,13
+big_q4b_l200_p1,a_cond,minvar,1538.0,extrapolated,0.3864,13
+big_q4b_l200_p1,a_cond,fixedv:0,1734.8,extrapolated,0.3497,13
+big_q4b_l200_p1,a_cond,fixedv:0.25,1305.4,extrapolated,0.3868,13
+big_q4b_l200_p1,a_cond,fixedv:0.5,1983.2,extrapolated,0.3534,13
+big_q4b_l200_p1,a_cond,fixedv:0.75,7327.0,extrapolated,0.2798,13
+big_q4b_l200_p1,a_cond,fixedv:1,90323.9,extrapolated beyond cap,0.2142,13
+big_l8b_base_p1,a_cond,grpo,7049.8,extrapolated,0.2537,11
+big_l8b_base_p1,a_cond,minvar,7804.0,extrapolated,0.2546,11
+big_l8b_base_p1,a_cond,fixedv:0,9445.9,extrapolated,0.2469,11
+big_l8b_base_p1,a_cond,fixedv:0.25,940164.7,extrapolated beyond cap,0.1486,11
+big_l8b_base_p1,a_cond,fixedv:0.5,682842.3,extrapolated beyond cap,0.1071,11
+big_l8b_base_p1,a_cond,fixedv:0.75,582732.9,extrapolated beyond cap,0.0784,11
+big_l8b_base_p1,a_cond,fixedv:1,377351.7,extrapolated beyond cap,0.0613,11
+big_l8b_e20_p1,a_cond,grpo,1096.0,extrapolated,0.4088,9
+big_l8b_e20_p1,a_cond,minvar,1084.1,extrapolated,0.4104,9
+big_l8b_e20_p1,a_cond,fixedv:0,5304.6,extrapolated,0.2473,9
+big_l8b_e20_p1,a_cond,fixedv:0.25,2829.6,extrapolated,0.2982,9
+big_l8b_e20_p1,a_cond,fixedv:0.5,8083.0,extrapolated,0.2591,9
+big_l8b_e20_p1,a_cond,fixedv:0.75,370913.3,extrapolated beyond cap,0.1795,9
+big_l8b_e20_p1,a_cond,fixedv:1,3234.7,extrapolated,0.2857,9
+big_l8b_l90_p1,a_cond,grpo,186.8,measured,0.6568,8
+big_l8b_l90_p1,a_cond,minvar,184.5,measured,0.6585,8
+big_l8b_l90_p1,a_cond,fixedv:0,966.3,extrapolated,0.4151,8
+big_l8b_l90_p1,a_cond,fixedv:0.25,465.0,measured,0.5157,8
+big_l8b_l90_p1,a_cond,fixedv:0.5,313.1,measured,0.5788,8
+big_l8b_l90_p1,a_cond,fixedv:0.75,275.1,measured,0.5946,8
+big_l8b_l90_p1,a_cond,fixedv:1,281.3,measured,0.5967,8
+big_q06_base_p1,a_uncond,grpo,,not estimable,0.0099,11
+big_q06_base_p1,a_uncond,minvar,,not estimable,0.0106,11
+big_q06_base_p1,a_uncond,fixedv:0,,not estimable,0.0102,11
+big_q06_base_p1,a_uncond,fixedv:0.25,,not estimable,0.0062,11
+big_q06_base_p1,a_uncond,fixedv:0.5,,not estimable,0.0062,11
+big_q06_base_p1,a_uncond,fixedv:0.75,,not estimable,0.0062,11
+big_q06_base_p1,a_uncond,fixedv:1,,not estimable,0.0062,11
+big_q06_e20_p1,a_uncond,grpo,491.9,extrapolated,0.4977,13
+big_q06_e20_p1,a_uncond,minvar,488.2,measured,0.5068,13
+big_q06_e20_p1,a_uncond,fixedv:0,1826.9,extrapolated,0.3371,13
+big_q06_e20_p1,a_uncond,fixedv:0.25,1012.3,extrapolated,0.4100,13
+big_q06_e20_p1,a_uncond,fixedv:0.5,2401.6,extrapolated,0.3081,13
+big_q06_e20_p1,a_uncond,fixedv:0.75,4553.8,extrapolated,0.2430,13
+big_q06_e20_p1,a_uncond,fixedv:1,8423.8,extrapolated,0.1914,13
+big_q06_l200_p1,a_uncond,grpo,5247.2,extrapolated,0.1968,11
+big_q06_l200_p1,a_uncond,minvar,5333.6,extrapolated,0.1968,11
+big_q06_l200_p1,a_uncond,fixedv:0,8469.7,extrapolated,0.1712,11
+big_q06_l200_p1,a_uncond,fixedv:0.25,50074.6,extrapolated beyond cap,0.0826,11
+big_q06_l200_p1,a_uncond,fixedv:0.5,211388.3,extrapolated beyond cap,0.0519,11
+big_q06_l200_p1,a_uncond,fixedv:0.75,,not estimable,0.0399,11
+big_q06_l200_p1,a_uncond,fixedv:1,68351.6,extrapolated beyond cap,0.0801,11
+big_q17_base_p1,a_uncond,grpo,19593.4,extrapolated beyond cap,0.1078,12
+big_q17_base_p1,a_uncond,minvar,23216.2,extrapolated beyond cap,0.1088,12
+big_q17_base_p1,a_uncond,fixedv:0,22470.4,extrapolated beyond cap,0.1092,12
+big_q17_base_p1,a_uncond,fixedv:0.25,,not estimable,0.0424,12
+big_q17_base_p1,a_uncond,fixedv:0.5,,not estimable,0.0268,12
+big_q17_base_p1,a_uncond,fixedv:0.75,,not estimable,0.0231,12
+big_q17_base_p1,a_uncond,fixedv:1,,not estimable,0.0174,12
+big_q17_e20_p1,a_uncond,grpo,562.5,extrapolated,0.4754,14
+big_q17_e20_p1,a_uncond,minvar,562.5,extrapolated,0.4750,14
+big_q17_e20_p1,a_uncond,fixedv:0,3156.4,extrapolated,0.2610,14
+big_q17_e20_p1,a_uncond,fixedv:0.25,1624.4,extrapolated,0.3396,14
+big_q17_e20_p1,a_uncond,fixedv:0.5,1611.2,extrapolated,0.3443,14
+big_q17_e20_p1,a_uncond,fixedv:0.75,1817.4,extrapolated,0.3349,14
+big_q17_e20_p1,a_uncond,fixedv:1,2837.9,extrapolated,0.2825,14
+big_q17_l200_p1,a_uncond,grpo,937.8,extrapolated,0.3790,13
+big_q17_l200_p1,a_uncond,minvar,927.7,extrapolated,0.3814,13
+big_q17_l200_p1,a_uncond,fixedv:0,7070.7,extrapolated,0.1409,13
+big_q17_l200_p1,a_uncond,fixedv:0.25,2099835.6,extrapolated beyond cap,0.0646,13
+big_q17_l200_p1,a_uncond,fixedv:0.5,311684.2,extrapolated beyond cap,0.0805,13
+big_q17_l200_p1,a_uncond,fixedv:0.75,7651.2,extrapolated,0.1721,13
+big_q17_l200_p1,a_uncond,fixedv:1,30938.2,extrapolated beyond cap,0.1213,13
+big_q4b_base_p1,a_uncond,grpo,3380.2,extrapolated,0.2521,12
+big_q4b_base_p1,a_uncond,minvar,3599.4,extrapolated,0.2525,12
+big_q4b_base_p1,a_uncond,fixedv:0,4981.6,extrapolated,0.2334,12
+big_q4b_base_p1,a_uncond,fixedv:0.25,11856.3,extrapolated beyond cap,0.1778,12
+big_q4b_base_p1,a_uncond,fixedv:0.5,38185.8,extrapolated beyond cap,0.1171,12
+big_q4b_base_p1,a_uncond,fixedv:0.75,92837.6,extrapolated beyond cap,0.0820,12
+big_q4b_base_p1,a_uncond,fixedv:1,171267.0,extrapolated beyond cap,0.0620,12
+big_q4b_e20_p1,a_uncond,grpo,1513.1,extrapolated,0.2943,13
+big_q4b_e20_p1,a_uncond,minvar,1525.5,extrapolated,0.2942,13
+big_q4b_e20_p1,a_uncond,fixedv:0,1711.0,extrapolated,0.2804,13
+big_q4b_e20_p1,a_uncond,fixedv:0.25,35367.6,extrapolated beyond cap,0.1150,13
+big_q4b_e20_p1,a_uncond,fixedv:0.5,57243.9,extrapolated beyond cap,0.1023,13
+big_q4b_e20_p1,a_uncond,fixedv:0.75,129957.5,extrapolated beyond cap,0.0805,13
+big_q4b_e20_p1,a_uncond,fixedv:1,5872.1,extrapolated,0.1739,13
+big_q4b_l200_p1,a_uncond,grpo,1123.1,extrapolated,0.3867,13
+big_q4b_l200_p1,a_uncond,minvar,1126.2,extrapolated,0.3864,13
+big_q4b_l200_p1,a_uncond,fixedv:0,1572.2,extrapolated,0.3497,13
+big_q4b_l200_p1,a_uncond,fixedv:0.25,1186.2,extrapolated,0.3868,13
+big_q4b_l200_p1,a_uncond,fixedv:0.5,1523.4,extrapolated,0.3534,13
+big_q4b_l200_p1,a_uncond,fixedv:0.75,2891.8,extrapolated,0.2798,13
+big_q4b_l200_p1,a_uncond,fixedv:1,5394.5,extrapolated,0.2142,13
+big_l8b_base_p1,a_uncond,grpo,2628.5,extrapolated,0.2537,11
+big_l8b_base_p1,a_uncond,minvar,2668.1,extrapolated,0.2546,11
+big_l8b_base_p1,a_uncond,fixedv:0,2972.3,extrapolated,0.2469,11
+big_l8b_base_p1,a_uncond,fixedv:0.25,16634.1,extrapolated beyond cap,0.1486,11
+big_l8b_base_p1,a_uncond,fixedv:0.5,43416.0,extrapolated beyond cap,0.1071,11
+big_l8b_base_p1,a_uncond,fixedv:0.75,107024.8,extrapolated beyond cap,0.0784,11
+big_l8b_base_p1,a_uncond,fixedv:1,193142.0,extrapolated beyond cap,0.0613,11
+big_l8b_e20_p1,a_uncond,grpo,1405.6,extrapolated,0.3467,10
+big_l8b_e20_p1,a_uncond,minvar,1401.4,extrapolated,0.3476,10
+big_l8b_e20_p1,a_uncond,fixedv:0,4137.2,extrapolated,0.2446,10
+big_l8b_e20_p1,a_uncond,fixedv:0.25,3165.0,extrapolated,0.2721,10
+big_l8b_e20_p1,a_uncond,fixedv:0.5,5248.5,extrapolated,0.2213,10
+big_l8b_e20_p1,a_uncond,fixedv:0.75,12147.3,extrapolated beyond cap,0.1589,10
+big_l8b_e20_p1,a_uncond,fixedv:1,3812.0,extrapolated,0.2088,10
+big_l8b_l90_p1,a_uncond,grpo,252.5,measured,0.6075,9
+big_l8b_l90_p1,a_uncond,minvar,246.3,measured,0.6107,9
+big_l8b_l90_p1,a_uncond,fixedv:0,1821.9,extrapolated,0.3278,9
+big_l8b_l90_p1,a_uncond,fixedv:0.25,856.9,extrapolated,0.4344,9
+big_l8b_l90_p1,a_uncond,fixedv:0.5,327.4,measured,0.5753,9
+big_l8b_l90_p1,a_uncond,fixedv:0.75,548.7,extrapolated,0.4967,9
+big_l8b_l90_p1,a_uncond,fixedv:1,337.1,measured,0.5665,9

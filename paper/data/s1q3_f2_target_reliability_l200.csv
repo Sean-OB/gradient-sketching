@@ -1,0 +1,17 @@
+target,split_half_cosine,aggregate_norm
+GRPO,0.77614,1.755106e+03
+fixed V = 0  (= positives only),0.35195,2.329222e+03
+fixed V = 0.25,0.47500,2.082014e+03
+fixed V = 0.5,0.56466,1.959800e+03
+fixed V = 0.75,0.54008,1.985794e+03
+fixed V = 1  (= negatives only),0.42579,2.154639e+03
+fixed V = pooled,0.55080,1.973240e+03
+GRPO positives,0.64557,8.650674e+02
+GRPO negatives,0.69497,1.149854e+03
+pass@2,0.75683,8.416634e+02
+pass@4,0.68244,4.223226e+02
+pass@8,0.53529,2.074358e+02
+all@2,0.76863,1.104389e+03
+"GRPO, std-normalized",0.67438,4.664207e+03
+"MaxRL, T = 16",0.66423,4.889826e+03
+"log p (MaxRL, TailRL)",0.08685,2.088843e+04

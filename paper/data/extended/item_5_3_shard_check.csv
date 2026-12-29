@@ -1,0 +1,5 @@
+shard,same_tokens,rollouts,tokens,max_abs_diff_sampler_logp
+s0,1,8192,4872316,0
+s1,1,8192,5727329,0
+s2,1,8192,4977862,0
+s3,1,8192,4339799,0

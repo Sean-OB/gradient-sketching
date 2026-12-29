@@ -1,0 +1,9 @@
+cell,prompts_with_both_outcomes,prompts,median_cos,fraction_negative
+big_q06_base_breadth_d1024,170,256,-0.0048,0.6000
+big_q06_l200_breadth_d1024,180,256,-0.0708,0.7556
+big_q17_base_breadth_d1024,214,256,-0.0431,0.7009
+big_q17_l200_breadth_d1024,196,256,-0.2425,0.8112
+big_q4b_base_breadth_d2048,225,256,-0.2188,0.8844
+big_q4b_l200_breadth_d2048,191,256,-0.2680,0.8743
+big_l8b_base_breadth,202,256,-0.0449,0.8119
+big_l8b_l90_breadth,139,256,-0.1100,0.8058

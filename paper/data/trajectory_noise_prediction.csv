@@ -1,0 +1,9 @@
+run,label,steps,R_measured,R_null_momentum,noise_space,B_prompts,B_usable,signal_to_noise_per_step,R_predicted_constant_signal,T_times_s,fit_r2,fit_intercept
+long_0p6b,"Qwen3-0.6B, online GRPO",1600,4.440,4.359,Adam-preconditioned gradient,1701669,0,,,,0.598,16.847
+long_0p6b,"Qwen3-0.6B, online GRPO",1600,4.440,4.359,raw gradient,262970,1,1.217e-04,4.759,0.195,0.939,1.682
+long_1p7b,"Qwen3-1.7B, online GRPO",1600,4.677,4.359,Adam-preconditioned gradient,551653,1,5.801e-05,4.554,0.093,0.961,-7.457
+long_1p7b,"Qwen3-1.7B, online GRPO",1600,4.677,4.359,raw gradient,319950,1,1.000e-04,4.690,0.160,0.960,-8.753
+grid_grpo_4b,"Qwen3-4B, online GRPO",1575,4.523,4.359,Adam-preconditioned gradient,380256,1,8.415e-05,4.635,0.133,0.936,4.220
+grid_grpo_4b,"Qwen3-4B, online GRPO",1575,4.523,4.359,raw gradient,257214,1,1.244e-04,4.761,0.196,0.985,-2.629
+grid_posonly_4b,"Qwen3-4B, online positives only",1575,4.269,4.359,Adam-preconditioned gradient,-432247,0,,,,1.000,286.216
+grid_posonly_4b,"Qwen3-4B, online positives only",1575,4.269,4.359,raw gradient,114293,1,2.800e-04,5.219,0.441,0.953,3.625

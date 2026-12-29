@@ -1,0 +1,224 @@
+diff --git a/skyrl/backends/skyrl_train/distributed/fsdp_strategy.py b/skyrl/backends/skyrl_train/distributed/fsdp_strategy.py
+index 4220aaa..424ce61 100644
+--- a/skyrl/backends/skyrl_train/distributed/fsdp_strategy.py
++++ b/skyrl/backends/skyrl_train/distributed/fsdp_strategy.py
+@@ -180,6 +180,8 @@ class FSDPStrategy(DistributedStrategy):
+             return grad_norm
+ 
+         optimizer.step()
++        if getattr(self, "tracer", None) is not None:
++            self.tracer.record(grad_norm)
+         if scheduler is not None:
+             scheduler.step()
+         optimizer.zero_grad()
+diff --git a/skyrl/backends/skyrl_train/utils/ppo_utils.py b/skyrl/backends/skyrl_train/utils/ppo_utils.py
+index 98f8cfb..a8edcd0 100644
+--- a/skyrl/backends/skyrl_train/utils/ppo_utils.py
++++ b/skyrl/backends/skyrl_train/utils/ppo_utils.py
+@@ -1214,6 +1214,12 @@ def apply_loss_reduction_to_advantages_minibatch(
+             prompt_tokens = loss_mask[p_start:p_end].sum().clamp(min=1)
+             normalized_advantages[p_start:p_end] = advantages[p_start:p_end] / (num_prompts * prompt_tokens)
+ 
++    # Option 5: token mean over the tokens that carry a nonzero advantage (positives-only objective)
++    elif loss_reduction == "positive_token_mean":
++        from collect.objectives import positive_token_mean
++
++        normalized_advantages = positive_token_mean(advantages, loss_mask)
++
+     else:
+         raise ValueError(f"Invalid loss reduction type: {loss_reduction}")
+ 
+diff --git a/skyrl/backends/skyrl_train/workers/fsdp/fsdp_worker.py b/skyrl/backends/skyrl_train/workers/fsdp/fsdp_worker.py
+index ca9f5ac..71610e9 100644
+--- a/skyrl/backends/skyrl_train/workers/fsdp/fsdp_worker.py
++++ b/skyrl/backends/skyrl_train/workers/fsdp/fsdp_worker.py
+@@ -192,6 +192,11 @@ class FSDPPolicyWorkerBase(PolicyWorkerBase):
+                 self.optimizer is not None and self.scheduler is not None
+             ), "FSDP preparation should create optimizer and scheduler"
+ 
++        if self.cfg.gradsketch.trace:
++            from collect import gradsketch
++
++            self.strategy.tracer = gradsketch.tracer_for(self)
++
+         # Enable expandable_segments after init so model weights stay in IPC-compatible
+         # standard CUDA memory; only subsequent activations use expandable segments.
+         self._set_expandable_segments(True)
+@@ -199,6 +204,16 @@ class FSDPPolicyWorkerBase(PolicyWorkerBase):
+         # Created only on profiled ranks.
+         self.profiler = build_profiler_from_policy_cfg(self.cfg)
+ 
++    def gradsketch_probe(self, batch):
++        from collect import gradsketch
++
++        return gradsketch.probe_group(self, batch)
++
++    def gradsketch_gram(self):
++        from collect import gradsketch
++
++        return gradsketch.exact_gram(self)
++
+     async def init_weight_sync_state(self, inference_engine_client, inference_engine_cfg: "InferenceEngineConfig"):
+         # Call super first to set _transfer_strategy_cls and create sender/receivers
+         await super().init_weight_sync_state(inference_engine_client, inference_engine_cfg)
+diff --git a/skyrl/train/config/config.py b/skyrl/train/config/config.py
+index 57c7521..374f4e9 100644
+--- a/skyrl/train/config/config.py
++++ b/skyrl/train/config/config.py
+@@ -1321,6 +1321,51 @@ class MTPConfig(BaseConfig):
+     """Weight ``w`` of the draft loss in ``policy_loss + w * draft_loss``."""
+ 
+ 
++@dataclass
++class GradSketchConfig(BaseConfig):
++    """Count-sketch collection of gradient geometry (``collect/gradsketch.py``)."""
++
++    probe: bool = False
++    """Sketch the score gradient of every trajectory of the first batch, write a cell, and stop."""
++    trace: bool = False
++    """Sketch g, g/sqrt(v), m and the Adam update at every optimizer step."""
++    buckets: int = 1024
++    """Buckets per parameter group."""
++    flat_buckets: int = 4096
++    """Buckets of the flat sketches: the trace's, and the probe's with ``flat``."""
++    flat: bool = False
++    """Probe: one flat sketch of all parameters (group ``all``) instead of one per group."""
++    group_by: str = "component"
++    """Probe: ``component`` (layer_<i>.attn / .mlp / .norm) or ``layer`` (one group per block)."""
++    seed: int = 0
++    streams: List[str] = field(default_factory=lambda: ["is"])
++    """Probe: ``raw`` (plain score), ``is`` (token-level importance sampling) and ``tis`` (the same,
++    truncated at ``is_clip``), one backward each; the first is ``sketch``, the others sketch_<name>."""
++    is_clip: float = 2.0
++    exact_gram: bool = False
++    """Probe: exact per-group Grams of the first stream over all trajectories (one shard only;
++    holds 4 bytes per parameter per trajectory in host memory)."""
++    rollouts: str = ""
++    """Probe: re-score the rollouts an earlier probe saved (its export_path) instead of sampling."""
++    model_name: str = ""
++    """Model label written to the manifest, e.g. Qwen3-4B; the model path when empty."""
++    stage: str = ""
++    """Probe: checkpoint label written to the manifest."""
++    collection: str = ""
++    """Probe: collection label written to the manifest, e.g. depth or breadth."""
++    shard: int = 0
++    num_shards: int = 1
++    """Probe: this run holds rows shard, shard + num_shards, ... of the full prompt set."""
++    cache_rollouts: bool = False
++    """Write every rollout batch the trainer trains on to ``export_path/gradsketch/rollouts``."""
++    replay: str = ""
++    """Train on the rollout cache in this directory instead of generating (``collect/replay.py``)."""
++    replay_seed: int = 42
++    """Replay: seed of the shuffle over groups."""
++    replay_logprobs: bool = False
++    """Replay: pass the cached sampler logprobs to the trainer, so that TIS also corrects staleness."""
++
++
+ # ---------------------------------------------------------------------------
+ # Trainer (top-level)
+ # ---------------------------------------------------------------------------
+@@ -1350,6 +1395,7 @@ class TrainerConfig(BaseConfig):
+     algorithm: AlgorithmConfig = field(default_factory=AlgorithmConfig)
+     mtp: MTPConfig = field(default_factory=MTPConfig)
+     fully_async: FullyAsyncConfig = field(default_factory=FullyAsyncConfig)
++    gradsketch: GradSketchConfig = field(default_factory=GradSketchConfig)
+     gradient_checkpointing: bool = True
+     """Use gradient checkpointing (activation recomputation) to trade compute for memory."""
+     gradient_checkpointing_use_reentrant: bool = False
+diff --git a/skyrl/train/config/sft_config.py b/skyrl/train/config/sft_config.py
+index e399127..0b602e8 100644
+--- a/skyrl/train/config/sft_config.py
++++ b/skyrl/train/config/sft_config.py
+@@ -23,7 +23,7 @@ from skyrl.train.config import (
+     SkyRLTrainConfig,
+     TorchProfilerConfig,
+ )
+-from skyrl.train.config.config import overrides_dict_to_dotlist
++from skyrl.train.config.config import GradSketchConfig, overrides_dict_to_dotlist
+ 
+ # ---------------------------------------------------------------------------
+ # TrainOnWhat enum
+@@ -306,6 +306,9 @@ class SFTConfig(BaseConfig):
+     """If set, stop training after this many steps regardless of num_steps or num_epochs.
+     Useful for CI smoke tests and quick validation runs."""
+ 
++    gradsketch: GradSketchConfig = field(default_factory=GradSketchConfig)
++    """Count-sketch collection (``collect/gradsketch.py``); only ``trace`` applies to SFT."""
++
+     def resolved_bin_capacity(self) -> int:
+         """FFD bin capacity (max tokens per bin) when sequence packing is enabled.
+ 
+@@ -693,5 +696,8 @@ def build_skyrl_config_for_sft(sft_cfg: SFTConfig) -> SkyRLTrainConfig:
+         elif sft_cfg.ckpt_path:
+             cfg.trainer.export_path = os.path.join(sft_cfg.ckpt_path, "hf_exports")
+         # else: leave cfg.trainer.export_path at its default (~/exports/)
++    if sft_cfg.export_path:
++        cfg.trainer.export_path = sft_cfg.export_path
++    cfg.trainer.gradsketch = sft_cfg.gradsketch
+ 
+     return cfg
+diff --git a/skyrl/train/sft_trainer.py b/skyrl/train/sft_trainer.py
+index 80d187e..9b4a8d2 100644
+--- a/skyrl/train/sft_trainer.py
++++ b/skyrl/train/sft_trainer.py
+@@ -838,6 +838,10 @@ class SFTTrainer:
+         self._ray_gpu_monitor = RayGpuMonitor() if cfg.enable_ray_gpu_monitor else None
+ 
+         self._callback_handler = CallbackHandler(callbacks)
++        if self.cfg.trainer.gradsketch.trace:
++            from collect import sft
++
++            self.add_callback(sft.trace_callback())
+         self._training_control = TrainingControl()
+         # Loop metadata used to build CallbackInput. Populated in train().
+         self._total_steps: int = 0
+diff --git a/skyrl/train/trainer.py b/skyrl/train/trainer.py
+index ae5eec4..55a7d1f 100644
+--- a/skyrl/train/trainer.py
++++ b/skyrl/train/trainer.py
+@@ -158,6 +158,14 @@ class RayPPOTrainer:
+         self.dispatch: WorkerDispatch = None
+ 
+         self._callback_handler = CallbackHandler(callbacks)
++        if cfg.trainer.gradsketch.trace:
++            from collect import gradsketch
++
++            self.add_callback(gradsketch.trace_callback())
++        if cfg.trainer.gradsketch.rollouts:  # re-score saved rollouts: they replace sampling
++            from collect import gradsketch
++
++            self.generator = gradsketch.SavedRollouts(cfg)
+         self._training_control = TrainingControl()
+         self._current_epoch: int = 0
+ 
+@@ -420,6 +428,13 @@ class RayPPOTrainer:
+                         with Timer("convert_to_training_input", self.all_timings):
+                             training_input: TrainingInputBatch = self.convert_to_training_input(generator_output, uids)
+ 
++                        if self.cfg.trainer.gradsketch.probe:  # probe only: sketch this batch, no update
++                            from collect import gradsketch
++
++                            gradsketch.probe(self, training_input)
++                            self.tracker.finish()
++                            return
++
+                         # 4. Inference and calculate values, log probs, rewards, kl divergence
+                         with Timer("fwd_logprobs_values_reward", self.all_timings):
+                             training_input = self.fwd_logprobs_values_reward(training_input)
+diff --git a/skyrl/train/utils/utils.py b/skyrl/train/utils/utils.py
+index e90c596..9476d58 100644
+--- a/skyrl/train/utils/utils.py
++++ b/skyrl/train/utils/utils.py
+@@ -382,10 +382,11 @@ def validate_cfg(cfg: SkyRLTrainConfig):
+         "sequence_mean",
+         "seq_mean_token_sum_norm",
+         "prompt_mean",
++        "positive_token_mean",
+     ), (
+         f"invalid loss_reduction: {cfg.trainer.algorithm.loss_reduction}. "
+         f"Must be one of `['token_mean', 'token_mean_legacy', 'sequence_mean', "
+-        f"'seq_mean_token_sum_norm', 'prompt_mean']`"
++        f"'seq_mean_token_sum_norm', 'prompt_mean', 'positive_token_mean']`"
+     )
+     if cfg.trainer.algorithm.loss_reduction == "seq_mean_token_sum_norm":
+         if cfg.trainer.algorithm.max_seq_len is None:

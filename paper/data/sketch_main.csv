@@ -1,0 +1,61 @@
+panel,cell,model,stage,metric,n_trajectories,param_groups,estimator,J_rel,numbers_stored_per_gradient,detail
+"raw gradient, 7 exact-Gram cells",gram0p6b_run1,Qwen3-0.6B,base,raw,64,31,sketch,0.38801,31744,1024 buckets x 31 groups
+"raw gradient, 7 exact-Gram cells",gram0p6b_run1,Qwen3-0.6B,base,raw,64,31,lm_head,0.85925,155582464,exact
+"raw gradient, 7 exact-Gram cells",gram0p6b_run1,Qwen3-0.6B,base,raw,64,31,last_block,1.23040,15730944,"exact, layer_027"
+"raw gradient, 7 exact-Gram cells",gram0p6b_run1,Qwen3-0.6B,base,raw,64,31,best_block,0.61909,15730944,"exact, layer_019 (min over 28 blocks)"
+"raw gradient, 7 exact-Gram cells",gram0p6b_e20_run1,Qwen3-0.6B,step 20,raw,64,31,sketch,0.08833,31744,1024 buckets x 31 groups
+"raw gradient, 7 exact-Gram cells",gram0p6b_e20_run1,Qwen3-0.6B,step 20,raw,64,31,lm_head,0.36691,155582464,exact
+"raw gradient, 7 exact-Gram cells",gram0p6b_e20_run1,Qwen3-0.6B,step 20,raw,64,31,last_block,0.47418,15730944,"exact, layer_027"
+"raw gradient, 7 exact-Gram cells",gram0p6b_e20_run1,Qwen3-0.6B,step 20,raw,64,31,best_block,0.18224,15730944,"exact, layer_012 (min over 28 blocks)"
+"raw gradient, 7 exact-Gram cells",gram0p6b_l200_run1,Qwen3-0.6B,step 200,raw,64,31,sketch,0.49992,31744,1024 buckets x 31 groups
+"raw gradient, 7 exact-Gram cells",gram0p6b_l200_run1,Qwen3-0.6B,step 200,raw,64,31,lm_head,1.38434,155582464,exact
+"raw gradient, 7 exact-Gram cells",gram0p6b_l200_run1,Qwen3-0.6B,step 200,raw,64,31,last_block,1.89799,15730944,"exact, layer_027"
+"raw gradient, 7 exact-Gram cells",gram0p6b_l200_run1,Qwen3-0.6B,step 200,raw,64,31,best_block,0.85197,15730944,"exact, layer_017 (min over 28 blocks)"
+"raw gradient, 7 exact-Gram cells",gram1p7b_l200_run1,Qwen3-1.7B,step 200,raw,64,31,sketch,0.71224,31744,1024 buckets x 31 groups
+"raw gradient, 7 exact-Gram cells",gram1p7b_l200_run1,Qwen3-1.7B,step 200,raw,64,31,lm_head,1.44651,311164928,exact
+"raw gradient, 7 exact-Gram cells",gram1p7b_l200_run1,Qwen3-1.7B,step 200,raw,64,31,last_block,1.49514,50336000,"exact, layer_027"
+"raw gradient, 7 exact-Gram cells",gram1p7b_l200_run1,Qwen3-1.7B,step 200,raw,64,31,best_block,0.52151,50336000,"exact, layer_002 (min over 28 blocks)"
+"raw gradient, 7 exact-Gram cells",gram4b_base_run1,Qwen3-4B,base,raw,64,39,sketch,0.20444,39936,1024 buckets x 39 groups
+"raw gradient, 7 exact-Gram cells",gram4b_base_run1,Qwen3-4B,base,raw,64,39,lm_head,0.84303,388956160,exact
+"raw gradient, 7 exact-Gram cells",gram4b_base_run1,Qwen3-4B,base,raw,64,39,last_block,0.96753,100930816,"exact, layer_035"
+"raw gradient, 7 exact-Gram cells",gram4b_base_run1,Qwen3-4B,base,raw,64,39,best_block,0.58573,100930816,"exact, layer_006 (min over 36 blocks)"
+"raw gradient, 7 exact-Gram cells",gram4b_l200_run2,Qwen3-4B,step 200,raw,64,39,sketch,0.38937,39936,1024 buckets x 39 groups
+"raw gradient, 7 exact-Gram cells",gram4b_l200_run2,Qwen3-4B,step 200,raw,64,39,lm_head,1.40109,388956160,exact
+"raw gradient, 7 exact-Gram cells",gram4b_l200_run2,Qwen3-4B,step 200,raw,64,39,last_block,1.93382,100930816,"exact, layer_035"
+"raw gradient, 7 exact-Gram cells",gram4b_l200_run2,Qwen3-4B,step 200,raw,64,39,best_block,0.61383,100930816,"exact, layer_017 (min over 36 blocks)"
+"raw gradient, 7 exact-Gram cells",gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,raw,32,35,sketch,0.46306,35840,1024 buckets x 35 groups
+"raw gradient, 7 exact-Gram cells",gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,raw,32,35,lm_head,1.29763,525336576,exact
+"raw gradient, 7 exact-Gram cells",gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,raw,32,35,last_block,1.83326,218112000,"exact, layer_031"
+"raw gradient, 7 exact-Gram cells",gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,raw,32,35,best_block,0.56801,218112000,"exact, layer_009 (min over 32 blocks)"
+"Adam panel, collection 31 groups",gramadam0p6b_l200_run3,Qwen3-0.6B,step 200,raw,64,31,sketch,0.49643,31744,1024 buckets x 31 groups
+"Adam panel, collection 31 groups",gramadam0p6b_l200_run3,Qwen3-0.6B,step 200,raw,64,31,lm_head,1.36711,155582464,exact
+"Adam panel, collection 31 groups",gramadam0p6b_l200_run3,Qwen3-0.6B,step 200,raw,64,31,last_block,1.90722,15730944,"exact, layer_027"
+"Adam panel, collection 31 groups",gramadam0p6b_l200_run3,Qwen3-0.6B,step 200,raw,64,31,best_block,0.82122,15730944,"exact, layer_017 (min over 28 blocks)"
+"Adam panel, collection 31 groups, repeat",gramadam0p6b_l200_run4,Qwen3-0.6B,step 200,raw,64,31,sketch,0.52534,31744,1024 buckets x 31 groups
+"Adam panel, collection 31 groups, repeat",gramadam0p6b_l200_run4,Qwen3-0.6B,step 200,raw,64,31,lm_head,1.46838,155582464,exact
+"Adam panel, collection 31 groups, repeat",gramadam0p6b_l200_run4,Qwen3-0.6B,step 200,raw,64,31,last_block,2.05001,15730944,"exact, layer_027"
+"Adam panel, collection 31 groups, repeat",gramadam0p6b_l200_run4,Qwen3-0.6B,step 200,raw,64,31,best_block,0.87776,15730944,"exact, layer_017 (min over 28 blocks)"
+"Adam panel, collection 87 groups",gramadam0p6b_l200_run5,Qwen3-0.6B,step 200,raw,64,87,sketch,0.48273,89088,1024 buckets x 87 groups
+"Adam panel, collection 87 groups",gramadam0p6b_l200_run5,Qwen3-0.6B,step 200,raw,64,87,lm_head,1.31157,155582464,exact
+"Adam panel, collection 87 groups",gramadam0p6b_l200_run5,Qwen3-0.6B,step 200,raw,64,87,last_block,1.71168,15730944,"exact, layer_027"
+"Adam panel, collection 87 groups",gramadam0p6b_l200_run5,Qwen3-0.6B,step 200,raw,64,87,best_block,0.81393,15730944,"exact, layer_017 (min over 28 blocks)"
+"Adam panel, mean of 3 collections (shown)",mean,Qwen3-0.6B,step 200,raw,64,31/31/87,sketch,0.50150,31744/31744/89088,mean of 3; range 0.483-0.525
+"Adam panel, mean of 3 collections (shown)",mean,Qwen3-0.6B,step 200,raw,64,31/31/87,lm_head,1.38235,155582464/155582464/155582464,mean of 3; range 1.312-1.468
+"Adam panel, mean of 3 collections (shown)",mean,Qwen3-0.6B,step 200,raw,64,31/31/87,last_block,1.88964,15730944/15730944/15730944,mean of 3; range 1.712-2.050
+"Adam panel, mean of 3 collections (shown)",mean,Qwen3-0.6B,step 200,raw,64,31/31/87,best_block,0.83764,15730944/15730944/15730944,mean of 3; range 0.814-0.878
+"Adam panel, collection 31 groups",gramadam0p6b_l200_run3,Qwen3-0.6B,step 200,adam,64,31,sketch,0.21376,31744,1024 buckets x 31 groups
+"Adam panel, collection 31 groups",gramadam0p6b_l200_run3,Qwen3-0.6B,step 200,adam,64,31,lm_head,2.17723,155582464,exact
+"Adam panel, collection 31 groups",gramadam0p6b_l200_run3,Qwen3-0.6B,step 200,adam,64,31,last_block,1.27501,15730944,"exact, layer_027"
+"Adam panel, collection 31 groups",gramadam0p6b_l200_run3,Qwen3-0.6B,step 200,adam,64,31,best_block,0.82388,15730944,"exact, layer_020 (min over 28 blocks)"
+"Adam panel, collection 31 groups, repeat",gramadam0p6b_l200_run4,Qwen3-0.6B,step 200,adam,64,31,sketch,0.19092,31744,1024 buckets x 31 groups
+"Adam panel, collection 31 groups, repeat",gramadam0p6b_l200_run4,Qwen3-0.6B,step 200,adam,64,31,lm_head,1.75053,155582464,exact
+"Adam panel, collection 31 groups, repeat",gramadam0p6b_l200_run4,Qwen3-0.6B,step 200,adam,64,31,last_block,1.28492,15730944,"exact, layer_027"
+"Adam panel, collection 31 groups, repeat",gramadam0p6b_l200_run4,Qwen3-0.6B,step 200,adam,64,31,best_block,0.97946,15730944,"exact, layer_016 (min over 28 blocks)"
+"Adam panel, collection 87 groups",gramadam0p6b_l200_run5,Qwen3-0.6B,step 200,adam,64,87,sketch,0.21091,89088,1024 buckets x 87 groups
+"Adam panel, collection 87 groups",gramadam0p6b_l200_run5,Qwen3-0.6B,step 200,adam,64,87,lm_head,2.74205,155582464,exact
+"Adam panel, collection 87 groups",gramadam0p6b_l200_run5,Qwen3-0.6B,step 200,adam,64,87,last_block,1.24480,15730944,"exact, layer_027"
+"Adam panel, collection 87 groups",gramadam0p6b_l200_run5,Qwen3-0.6B,step 200,adam,64,87,best_block,0.84433,15730944,"exact, layer_019 (min over 28 blocks)"
+"Adam panel, mean of 3 collections (shown)",mean,Qwen3-0.6B,step 200,adam,64,31/31/87,sketch,0.20520,31744/31744/89088,mean of 3; range 0.191-0.214
+"Adam panel, mean of 3 collections (shown)",mean,Qwen3-0.6B,step 200,adam,64,31/31/87,lm_head,2.22327,155582464/155582464/155582464,mean of 3; range 1.751-2.742
+"Adam panel, mean of 3 collections (shown)",mean,Qwen3-0.6B,step 200,adam,64,31/31/87,last_block,1.26825,15730944/15730944/15730944,mean of 3; range 1.245-1.285
+"Adam panel, mean of 3 collections (shown)",mean,Qwen3-0.6B,step 200,adam,64,31/31/87,best_block,0.88255,15730944/15730944/15730944,mean of 3; range 0.824-0.979

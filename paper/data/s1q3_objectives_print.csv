@@ -1,0 +1,39 @@
+panel,target_a,target_b,cosine
+a,"GRPO, std-normalized",GRPO,0.93534
+a,pass@2,GRPO,0.86959
+a,pass@2,"GRPO, std-normalized",0.77984
+a,pass@4,GRPO,0.59024
+a,pass@4,"GRPO, std-normalized",0.57199
+a,pass@4,pass@2,0.88144
+a,pass@8,GRPO,0.36196
+a,pass@8,"GRPO, std-normalized",0.41409
+a,pass@8,pass@2,0.65890
+a,pass@8,pass@4,0.90369
+a,"MaxRL, T = 16",GRPO,0.79697
+a,"MaxRL, T = 16","GRPO, std-normalized",0.77461
+a,"MaxRL, T = 16",pass@2,0.94876
+a,"MaxRL, T = 16",pass@4,0.94233
+a,"MaxRL, T = 16",pass@8,0.84129
+a,"log p (MaxRL, TailRL)",GRPO,0.26591
+a,"log p (MaxRL, TailRL)","GRPO, std-normalized",0.36416
+a,"log p (MaxRL, TailRL)",pass@2,0.33010
+a,"log p (MaxRL, TailRL)",pass@4,0.35302
+a,"log p (MaxRL, TailRL)",pass@8,0.37822
+a,"log p (MaxRL, TailRL)","MaxRL, T = 16",0.39283
+a,all@2,GRPO,0.92649
+a,all@2,"GRPO, std-normalized",0.89214
+a,all@2,pass@2,0.61985
+a,all@2,pass@4,0.26626
+a,all@2,pass@8,0.07308
+a,all@2,"MaxRL, T = 16",0.54349
+a,all@2,"log p (MaxRL, TailRL)",0.17102
+b,GRPO positives,GRPO,0.82546
+b,GRPO negatives,GRPO,0.90535
+b,GRPO negatives,GRPO positives,0.50764
+b,pass@2,GRPO,0.86959
+b,pass@2,GRPO positives,0.95335
+b,pass@2,GRPO negatives,0.61008
+b,all@2,GRPO,0.92649
+b,all@2,GRPO positives,0.58528
+b,all@2,GRPO negatives,0.97385
+b,all@2,pass@2,0.61985

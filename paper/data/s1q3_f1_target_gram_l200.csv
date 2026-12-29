@@ -1,0 +1,65 @@
+target_a,target_b,cosine
+GRPO,GRPO,1.00000
+GRPO,"GRPO, std-normalized",0.93534
+GRPO,pass@2,0.86959
+GRPO,pass@4,0.59024
+GRPO,pass@8,0.36196
+GRPO,"MaxRL, T = 16",0.79697
+GRPO,"log p (MaxRL, TailRL)",0.26591
+GRPO,all@2,0.92649
+"GRPO, std-normalized",GRPO,0.93534
+"GRPO, std-normalized","GRPO, std-normalized",1.00000
+"GRPO, std-normalized",pass@2,0.77984
+"GRPO, std-normalized",pass@4,0.57199
+"GRPO, std-normalized",pass@8,0.41409
+"GRPO, std-normalized","MaxRL, T = 16",0.77461
+"GRPO, std-normalized","log p (MaxRL, TailRL)",0.36416
+"GRPO, std-normalized",all@2,0.89214
+pass@2,GRPO,0.86959
+pass@2,"GRPO, std-normalized",0.77984
+pass@2,pass@2,1.00000
+pass@2,pass@4,0.88144
+pass@2,pass@8,0.65890
+pass@2,"MaxRL, T = 16",0.94876
+pass@2,"log p (MaxRL, TailRL)",0.33010
+pass@2,all@2,0.61985
+pass@4,GRPO,0.59024
+pass@4,"GRPO, std-normalized",0.57199
+pass@4,pass@2,0.88144
+pass@4,pass@4,1.00000
+pass@4,pass@8,0.90369
+pass@4,"MaxRL, T = 16",0.94233
+pass@4,"log p (MaxRL, TailRL)",0.35302
+pass@4,all@2,0.26626
+pass@8,GRPO,0.36196
+pass@8,"GRPO, std-normalized",0.41409
+pass@8,pass@2,0.65890
+pass@8,pass@4,0.90369
+pass@8,pass@8,1.00000
+pass@8,"MaxRL, T = 16",0.84129
+pass@8,"log p (MaxRL, TailRL)",0.37822
+pass@8,all@2,0.07308
+"MaxRL, T = 16",GRPO,0.79697
+"MaxRL, T = 16","GRPO, std-normalized",0.77461
+"MaxRL, T = 16",pass@2,0.94876
+"MaxRL, T = 16",pass@4,0.94233
+"MaxRL, T = 16",pass@8,0.84129
+"MaxRL, T = 16","MaxRL, T = 16",1.00000
+"MaxRL, T = 16","log p (MaxRL, TailRL)",0.39283
+"MaxRL, T = 16",all@2,0.54349
+"log p (MaxRL, TailRL)",GRPO,0.26591
+"log p (MaxRL, TailRL)","GRPO, std-normalized",0.36416
+"log p (MaxRL, TailRL)",pass@2,0.33010
+"log p (MaxRL, TailRL)",pass@4,0.35302
+"log p (MaxRL, TailRL)",pass@8,0.37822
+"log p (MaxRL, TailRL)","MaxRL, T = 16",0.39283
+"log p (MaxRL, TailRL)","log p (MaxRL, TailRL)",1.00000
+"log p (MaxRL, TailRL)",all@2,0.17102
+all@2,GRPO,0.92649
+all@2,"GRPO, std-normalized",0.89214
+all@2,pass@2,0.61985
+all@2,pass@4,0.26626
+all@2,pass@8,0.07308
+all@2,"MaxRL, T = 16",0.54349
+all@2,"log p (MaxRL, TailRL)",0.17102
+all@2,all@2,1.00000

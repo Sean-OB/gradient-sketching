@@ -1,0 +1,4 @@
+run,grad_align_mean,grad_align_se,grad_align_sd,adam_align_mean,adam_align_se,adam_align_sd,per_step_sketch_sd,n_steps
+qwen3-4b_grpo_online,0.010595,0.00039939,0.0158453,0.115072,0.000486916,0.0193177,0.015625,1575
+qwen3-4b_positives_online,0.012052,0.000397468,0.015769,0.109915,0.000514886,0.0204274,0.015625,1575
+qwen3-4b_positives_offline,0.0098243,0.000427065,0.0169432,0.115225,0.000966303,0.0383368,0.015625,1575

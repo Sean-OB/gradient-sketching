@@ -1,0 +1,37 @@
+section,item,probed_deepmath,traced_dapo
+training,Model,"Qwen3-0.6B-Base, Qwen3-1.7B-Base, Qwen3-4B-Base, Llama-3.1-8B-Instruct","Qwen3-0.6B-Base, Qwen3-1.7B-Base, Qwen3-4B-Base"
+training,Data,"DeepMath-103K (deduplicated; 101,877 prompts)","DAPO-Math-17k (deduplicated, not English-filtered; 17,391 prompts)"
+training,Rollouts per prompt,8,16
+training,Prompts per step,512,512
+training,Mini-batch,"32 prompts = 256 sequences; 16 optimizer steps per step, 1 pass","32 prompts = 512 sequences; 16 optimizer steps per step, 1 pass"
+training,Optimizer,AdamW,AdamW
+training,Learning rate,1e-06,1e-06
+training,"Adam $\beta_1, \beta_2$","0.9, 0.999","0.9, 0.999"
+training,Adam $\epsilon$,1e-08,"not recorded (not passed to AdamW, so the torch default)"
+training,Weight decay,0.1,0.1
+training,LR schedule,"constant with warmup, 160 warmup optimizer steps","constant with warmup, 160 warmup optimizer steps"
+training,Gradient clipping (norm),1.0,1.0
+training,PPO clip $\epsilon$ low / high,0.2 / 0.2,0.2 / 0.28
+training,Dual-clip $c$,10.0,10.0
+training,KL,none,none
+training,Loss aggregation,token mean,token mean (GRPO runs); positive token mean (4B positives-only arms)
+training,Advantage,"GRPO group mean, no std normalization","GRPO group mean, no std normalization (GRPO runs); rejection sampling (+1 on successes, 0 otherwise) (4B positives-only arms)"
+training,IS truncation,"token-level, truncated at 2.0","token-level, truncated at 2.0 (all but the offline arm); none (4B positives only, offline)"
+training,Max prompt / response tokens,"2,048 / 8,192","2,048 / 8,192"
+training,Temperature / top-$p$,1.0 / 1.0,1.0 / 1.0
+training,Dynamic sampling,off,"filter (drop zero-variance groups, up to 30 resampled batches) (0.6B, 1.7B); off (4B runs)"
+training,Overlong handling,off,"penalty buffer 4,096, factor 1.0; overlong filtering on (0.6B, 1.7B); off (4B runs)"
+training,Epochs (config),5,"20 (0.6B, 1.7B); 3 (4B runs)"
+training,Seed,43,42
+training,Parallelism,"FSDP, 8 ranks, bf16, gradient checkpointing; vLLM TP 1 x 8 engines, colocated","FSDP, 8 ranks, bf16, gradient checkpointing; vLLM TP 1 x 8 engines, colocated"
+training,vLLM KV cache,"default (0.6B, 4B); fp8 (1.7B, Llama)",default
+training,Steps run (global),"0.6B 240, 1.7B 300, 4B 330, Llama 90; probed at 20 and 200 (Llama 90)","0.6B 188, 1.7B 257, each 4B arm 99 (16 optimizer steps each)"
+training,GPU type x count,1 node (8 x H100 80GB) per run,1 node (8 x H100 80GB) per run
+training,Wall-clock per run,"submission to the probed checkpoint (includes queueing): 0.6B 21.1 h, 1.7B 19.4 h, 4B 38.4 h, Llama 15.9 h","1.7B 71.9 h (72 h deadline); 0.6B 59.5 h from submission; 4B GRPO 49.5 h, positives-only online 33.3 h, offline 19.0 h (to the final checkpoint)"
+probes,Probe prompts,"DeepMath-103K rows (the probed runs' training file): breadth 256, depth 16",
+probes,Prompts x rollouts per cell,"breadth 256 x 512 per generation; depth 16 x 2,048; exact-Gram 4 x 16 = 64 trajectories (Llama 4 x 8 = 32)",
+probes,Shards,breadth 8 strided shards of 32 prompts; depth 4 of 4; exact-Gram 1; one 1-node job each,
+probes,Sketch widths,"flat 4,096 (seeds 12345, 777); per-group 1,024 buckets per parameter group",
+probes,Parameter groups,"breadth / depth: 87 (0.6B, 1.7B), 111 (4B), 99 (Llama); exact-Gram: 31, 31, 39, 35",
+probes,GPU type x count,1 node (8 x H100 80GB) per shard,
+probes,Wall-clock per probe job,not recorded,

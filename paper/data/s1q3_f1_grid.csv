@@ -1,0 +1,225 @@
+cell,target_a,target_b,cosine
+big_q06_base_breadth_d1024,GRPO,"GRPO, std-normalized",0.95377
+big_q06_base_breadth_d1024,GRPO,pass@2,0.99993
+big_q06_base_breadth_d1024,GRPO,pass@4,0.99939
+big_q06_base_breadth_d1024,GRPO,pass@8,0.99677
+big_q06_base_breadth_d1024,GRPO,"MaxRL, T = 16",0.99708
+big_q06_base_breadth_d1024,GRPO,"log p (MaxRL, TailRL)",0.75841
+big_q06_base_breadth_d1024,GRPO,all@2,0.96235
+big_q06_base_breadth_d1024,"GRPO, std-normalized",pass@2,0.95642
+big_q06_base_breadth_d1024,"GRPO, std-normalized",pass@4,0.96139
+big_q06_base_breadth_d1024,"GRPO, std-normalized",pass@8,0.97003
+big_q06_base_breadth_d1024,"GRPO, std-normalized","MaxRL, T = 16",0.96969
+big_q06_base_breadth_d1024,"GRPO, std-normalized","log p (MaxRL, TailRL)",0.91134
+big_q06_base_breadth_d1024,"GRPO, std-normalized",all@2,0.85511
+big_q06_base_breadth_d1024,pass@2,pass@4,0.99973
+big_q06_base_breadth_d1024,pass@2,pass@8,0.99765
+big_q06_base_breadth_d1024,pass@2,"MaxRL, T = 16",0.99791
+big_q06_base_breadth_d1024,pass@2,"log p (MaxRL, TailRL)",0.76300
+big_q06_base_breadth_d1024,pass@2,all@2,0.95908
+big_q06_base_breadth_d1024,pass@4,pass@8,0.99897
+big_q06_base_breadth_d1024,pass@4,"MaxRL, T = 16",0.99914
+big_q06_base_breadth_d1024,pass@4,"log p (MaxRL, TailRL)",0.77201
+big_q06_base_breadth_d1024,pass@4,all@2,0.95224
+big_q06_base_breadth_d1024,pass@8,"MaxRL, T = 16",0.99999
+big_q06_base_breadth_d1024,pass@8,"log p (MaxRL, TailRL)",0.78935
+big_q06_base_breadth_d1024,pass@8,all@2,0.93749
+big_q06_base_breadth_d1024,"MaxRL, T = 16","log p (MaxRL, TailRL)",0.78868
+big_q06_base_breadth_d1024,"MaxRL, T = 16",all@2,0.93893
+big_q06_base_breadth_d1024,"log p (MaxRL, TailRL)",all@2,0.62278
+big_q06_l200_breadth_d1024,GRPO,"GRPO, std-normalized",0.89793
+big_q06_l200_breadth_d1024,GRPO,pass@2,0.85338
+big_q06_l200_breadth_d1024,GRPO,pass@4,0.58782
+big_q06_l200_breadth_d1024,GRPO,pass@8,0.37895
+big_q06_l200_breadth_d1024,GRPO,"MaxRL, T = 16",0.69385
+big_q06_l200_breadth_d1024,GRPO,"log p (MaxRL, TailRL)",0.19630
+big_q06_l200_breadth_d1024,GRPO,all@2,0.85602
+big_q06_l200_breadth_d1024,"GRPO, std-normalized",pass@2,0.79765
+big_q06_l200_breadth_d1024,"GRPO, std-normalized",pass@4,0.64797
+big_q06_l200_breadth_d1024,"GRPO, std-normalized",pass@8,0.55907
+big_q06_l200_breadth_d1024,"GRPO, std-normalized","MaxRL, T = 16",0.77762
+big_q06_l200_breadth_d1024,"GRPO, std-normalized","log p (MaxRL, TailRL)",0.48691
+big_q06_l200_breadth_d1024,"GRPO, std-normalized",all@2,0.73755
+big_q06_l200_breadth_d1024,pass@2,pass@4,0.90356
+big_q06_l200_breadth_d1024,pass@2,pass@8,0.71433
+big_q06_l200_breadth_d1024,pass@2,"MaxRL, T = 16",0.91967
+big_q06_l200_breadth_d1024,pass@2,"log p (MaxRL, TailRL)",0.35887
+big_q06_l200_breadth_d1024,pass@2,all@2,0.46104
+big_q06_l200_breadth_d1024,pass@4,pass@8,0.92401
+big_q06_l200_breadth_d1024,pass@4,"MaxRL, T = 16",0.97084
+big_q06_l200_breadth_d1024,pass@4,"log p (MaxRL, TailRL)",0.47105
+big_q06_l200_breadth_d1024,pass@4,all@2,0.10461
+big_q06_l200_breadth_d1024,pass@8,"MaxRL, T = 16",0.92426
+big_q06_l200_breadth_d1024,pass@8,"log p (MaxRL, TailRL)",0.57562
+big_q06_l200_breadth_d1024,pass@8,all@2,-0.06330
+big_q06_l200_breadth_d1024,"MaxRL, T = 16","log p (MaxRL, TailRL)",0.52462
+big_q06_l200_breadth_d1024,"MaxRL, T = 16",all@2,0.26913
+big_q06_l200_breadth_d1024,"log p (MaxRL, TailRL)",all@2,-0.02172
+big_q17_base_breadth_d1024,GRPO,"GRPO, std-normalized",0.98257
+big_q17_base_breadth_d1024,GRPO,pass@2,0.99912
+big_q17_base_breadth_d1024,GRPO,pass@4,0.99371
+big_q17_base_breadth_d1024,GRPO,pass@8,0.97725
+big_q17_base_breadth_d1024,GRPO,"MaxRL, T = 16",0.98763
+big_q17_base_breadth_d1024,GRPO,"log p (MaxRL, TailRL)",0.83146
+big_q17_base_breadth_d1024,GRPO,all@2,0.97429
+big_q17_base_breadth_d1024,"GRPO, std-normalized",pass@2,0.98761
+big_q17_base_breadth_d1024,"GRPO, std-normalized",pass@4,0.99305
+big_q17_base_breadth_d1024,"GRPO, std-normalized",pass@8,0.99427
+big_q17_base_breadth_d1024,"GRPO, std-normalized","MaxRL, T = 16",0.99600
+big_q17_base_breadth_d1024,"GRPO, std-normalized","log p (MaxRL, TailRL)",0.90995
+big_q17_base_breadth_d1024,"GRPO, std-normalized",all@2,0.92565
+big_q17_base_breadth_d1024,pass@2,pass@4,0.99752
+big_q17_base_breadth_d1024,pass@2,pass@8,0.98494
+big_q17_base_breadth_d1024,pass@2,"MaxRL, T = 16",0.99302
+big_q17_base_breadth_d1024,pass@2,"log p (MaxRL, TailRL)",0.84238
+big_q17_base_breadth_d1024,pass@2,all@2,0.96396
+big_q17_base_breadth_d1024,pass@4,pass@8,0.99446
+big_q17_base_breadth_d1024,pass@4,"MaxRL, T = 16",0.99858
+big_q17_base_breadth_d1024,pass@4,"log p (MaxRL, TailRL)",0.85971
+big_q17_base_breadth_d1024,pass@4,all@2,0.94310
+big_q17_base_breadth_d1024,pass@8,"MaxRL, T = 16",0.99839
+big_q17_base_breadth_d1024,pass@8,"log p (MaxRL, TailRL)",0.88326
+big_q17_base_breadth_d1024,pass@8,all@2,0.90630
+big_q17_base_breadth_d1024,"MaxRL, T = 16","log p (MaxRL, TailRL)",0.87484
+big_q17_base_breadth_d1024,"MaxRL, T = 16",all@2,0.92868
+big_q17_base_breadth_d1024,"log p (MaxRL, TailRL)",all@2,0.74760
+big_q17_l200_breadth_d1024,GRPO,"GRPO, std-normalized",0.92420
+big_q17_l200_breadth_d1024,GRPO,pass@2,0.87211
+big_q17_l200_breadth_d1024,GRPO,pass@4,0.64038
+big_q17_l200_breadth_d1024,GRPO,pass@8,0.41440
+big_q17_l200_breadth_d1024,GRPO,"MaxRL, T = 16",0.77230
+big_q17_l200_breadth_d1024,GRPO,"log p (MaxRL, TailRL)",0.22450
+big_q17_l200_breadth_d1024,GRPO,all@2,0.88281
+big_q17_l200_breadth_d1024,"GRPO, std-normalized",pass@2,0.78715
+big_q17_l200_breadth_d1024,"GRPO, std-normalized",pass@4,0.63644
+big_q17_l200_breadth_d1024,"GRPO, std-normalized",pass@8,0.50957
+big_q17_l200_breadth_d1024,"GRPO, std-normalized","MaxRL, T = 16",0.78040
+big_q17_l200_breadth_d1024,"GRPO, std-normalized","log p (MaxRL, TailRL)",0.40473
+big_q17_l200_breadth_d1024,"GRPO, std-normalized",all@2,0.83400
+big_q17_l200_breadth_d1024,pass@2,pass@4,0.90958
+big_q17_l200_breadth_d1024,pass@2,pass@8,0.69278
+big_q17_l200_breadth_d1024,pass@2,"MaxRL, T = 16",0.93690
+big_q17_l200_breadth_d1024,pass@2,"log p (MaxRL, TailRL)",0.36429
+big_q17_l200_breadth_d1024,pass@2,all@2,0.54007
+big_q17_l200_breadth_d1024,pass@4,pass@8,0.90329
+big_q17_l200_breadth_d1024,pass@4,"MaxRL, T = 16",0.96415
+big_q17_l200_breadth_d1024,pass@4,"log p (MaxRL, TailRL)",0.44979
+big_q17_l200_breadth_d1024,pass@4,all@2,0.22829
+big_q17_l200_breadth_d1024,pass@8,"MaxRL, T = 16",0.88901
+big_q17_l200_breadth_d1024,pass@8,"log p (MaxRL, TailRL)",0.51606
+big_q17_l200_breadth_d1024,pass@8,all@2,0.04773
+big_q17_l200_breadth_d1024,"MaxRL, T = 16","log p (MaxRL, TailRL)",0.47306
+big_q17_l200_breadth_d1024,"MaxRL, T = 16",all@2,0.42897
+big_q17_l200_breadth_d1024,"log p (MaxRL, TailRL)",all@2,0.03644
+big_q4b_base_breadth_d2048,GRPO,"GRPO, std-normalized",0.99512
+big_q4b_base_breadth_d2048,GRPO,pass@2,0.99906
+big_q4b_base_breadth_d2048,GRPO,pass@4,0.99364
+big_q4b_base_breadth_d2048,GRPO,pass@8,0.97442
+big_q4b_base_breadth_d2048,GRPO,"MaxRL, T = 16",0.99143
+big_q4b_base_breadth_d2048,GRPO,"log p (MaxRL, TailRL)",0.78841
+big_q4b_base_breadth_d2048,GRPO,all@2,0.99166
+big_q4b_base_breadth_d2048,"GRPO, std-normalized",pass@2,0.99706
+big_q4b_base_breadth_d2048,"GRPO, std-normalized",pass@4,0.99740
+big_q4b_base_breadth_d2048,"GRPO, std-normalized",pass@8,0.98944
+big_q4b_base_breadth_d2048,"GRPO, std-normalized","MaxRL, T = 16",0.99812
+big_q4b_base_breadth_d2048,"GRPO, std-normalized","log p (MaxRL, TailRL)",0.83437
+big_q4b_base_breadth_d2048,"GRPO, std-normalized",all@2,0.97827
+big_q4b_base_breadth_d2048,pass@2,pass@4,0.99750
+big_q4b_base_breadth_d2048,pass@2,pass@8,0.98202
+big_q4b_base_breadth_d2048,pass@2,"MaxRL, T = 16",0.99549
+big_q4b_base_breadth_d2048,pass@2,"log p (MaxRL, TailRL)",0.79776
+big_q4b_base_breadth_d2048,pass@2,all@2,0.98514
+big_q4b_base_breadth_d2048,pass@4,pass@8,0.99227
+big_q4b_base_breadth_d2048,pass@4,"MaxRL, T = 16",0.99916
+big_q4b_base_breadth_d2048,pass@4,"log p (MaxRL, TailRL)",0.81432
+big_q4b_base_breadth_d2048,pass@4,all@2,0.97110
+big_q4b_base_breadth_d2048,pass@8,"MaxRL, T = 16",0.99541
+big_q4b_base_breadth_d2048,pass@8,"log p (MaxRL, TailRL)",0.84233
+big_q4b_base_breadth_d2048,pass@8,all@2,0.94095
+big_q4b_base_breadth_d2048,"MaxRL, T = 16","log p (MaxRL, TailRL)",0.82506
+big_q4b_base_breadth_d2048,"MaxRL, T = 16",all@2,0.96829
+big_q4b_base_breadth_d2048,"log p (MaxRL, TailRL)",all@2,0.75182
+big_q4b_l200_breadth_d2048,GRPO,"GRPO, std-normalized",0.93534
+big_q4b_l200_breadth_d2048,GRPO,pass@2,0.86959
+big_q4b_l200_breadth_d2048,GRPO,pass@4,0.59024
+big_q4b_l200_breadth_d2048,GRPO,pass@8,0.36196
+big_q4b_l200_breadth_d2048,GRPO,"MaxRL, T = 16",0.79697
+big_q4b_l200_breadth_d2048,GRPO,"log p (MaxRL, TailRL)",0.26591
+big_q4b_l200_breadth_d2048,GRPO,all@2,0.92649
+big_q4b_l200_breadth_d2048,"GRPO, std-normalized",pass@2,0.77984
+big_q4b_l200_breadth_d2048,"GRPO, std-normalized",pass@4,0.57199
+big_q4b_l200_breadth_d2048,"GRPO, std-normalized",pass@8,0.41409
+big_q4b_l200_breadth_d2048,"GRPO, std-normalized","MaxRL, T = 16",0.77461
+big_q4b_l200_breadth_d2048,"GRPO, std-normalized","log p (MaxRL, TailRL)",0.36416
+big_q4b_l200_breadth_d2048,"GRPO, std-normalized",all@2,0.89214
+big_q4b_l200_breadth_d2048,pass@2,pass@4,0.88144
+big_q4b_l200_breadth_d2048,pass@2,pass@8,0.65890
+big_q4b_l200_breadth_d2048,pass@2,"MaxRL, T = 16",0.94876
+big_q4b_l200_breadth_d2048,pass@2,"log p (MaxRL, TailRL)",0.33010
+big_q4b_l200_breadth_d2048,pass@2,all@2,0.61985
+big_q4b_l200_breadth_d2048,pass@4,pass@8,0.90369
+big_q4b_l200_breadth_d2048,pass@4,"MaxRL, T = 16",0.94233
+big_q4b_l200_breadth_d2048,pass@4,"log p (MaxRL, TailRL)",0.35302
+big_q4b_l200_breadth_d2048,pass@4,all@2,0.26626
+big_q4b_l200_breadth_d2048,pass@8,"MaxRL, T = 16",0.84129
+big_q4b_l200_breadth_d2048,pass@8,"log p (MaxRL, TailRL)",0.37822
+big_q4b_l200_breadth_d2048,pass@8,all@2,0.07308
+big_q4b_l200_breadth_d2048,"MaxRL, T = 16","log p (MaxRL, TailRL)",0.39283
+big_q4b_l200_breadth_d2048,"MaxRL, T = 16",all@2,0.54349
+big_q4b_l200_breadth_d2048,"log p (MaxRL, TailRL)",all@2,0.17102
+big_l8b_base_breadth,GRPO,"GRPO, std-normalized",0.98484
+big_l8b_base_breadth,GRPO,pass@2,0.99288
+big_l8b_base_breadth,GRPO,pass@4,0.96667
+big_l8b_base_breadth,GRPO,pass@8,0.89646
+big_l8b_base_breadth,GRPO,"MaxRL, T = 16",0.96772
+big_l8b_base_breadth,GRPO,"log p (MaxRL, TailRL)",0.65452
+big_l8b_base_breadth,GRPO,all@2,0.97582
+big_l8b_base_breadth,"GRPO, std-normalized",pass@2,0.98592
+big_l8b_base_breadth,"GRPO, std-normalized",pass@4,0.97843
+big_l8b_base_breadth,"GRPO, std-normalized",pass@8,0.94326
+big_l8b_base_breadth,"GRPO, std-normalized","MaxRL, T = 16",0.98707
+big_l8b_base_breadth,"GRPO, std-normalized","log p (MaxRL, TailRL)",0.76246
+big_l8b_base_breadth,"GRPO, std-normalized",all@2,0.94617
+big_l8b_base_breadth,pass@2,pass@4,0.98829
+big_l8b_base_breadth,pass@2,pass@8,0.92859
+big_l8b_base_breadth,pass@2,"MaxRL, T = 16",0.98444
+big_l8b_base_breadth,pass@2,"log p (MaxRL, TailRL)",0.67411
+big_l8b_base_breadth,pass@2,all@2,0.94285
+big_l8b_base_breadth,pass@4,pass@8,0.97044
+big_l8b_base_breadth,pass@4,"MaxRL, T = 16",0.99622
+big_l8b_base_breadth,pass@4,"log p (MaxRL, TailRL)",0.70579
+big_l8b_base_breadth,pass@4,all@2,0.89099
+big_l8b_base_breadth,pass@8,"MaxRL, T = 16",0.97860
+big_l8b_base_breadth,pass@8,"log p (MaxRL, TailRL)",0.75631
+big_l8b_base_breadth,pass@8,all@2,0.80411
+big_l8b_base_breadth,"MaxRL, T = 16","log p (MaxRL, TailRL)",0.73168
+big_l8b_base_breadth,"MaxRL, T = 16",all@2,0.90100
+big_l8b_base_breadth,"log p (MaxRL, TailRL)",all@2,0.59419
+big_l8b_l90_breadth,GRPO,"GRPO, std-normalized",0.78007
+big_l8b_l90_breadth,GRPO,pass@2,0.88544
+big_l8b_l90_breadth,GRPO,pass@4,0.67733
+big_l8b_l90_breadth,GRPO,pass@8,0.51468
+big_l8b_l90_breadth,GRPO,"MaxRL, T = 16",0.68414
+big_l8b_l90_breadth,GRPO,"log p (MaxRL, TailRL)",0.42310
+big_l8b_l90_breadth,GRPO,all@2,0.82644
+big_l8b_l90_breadth,"GRPO, std-normalized",pass@2,0.85703
+big_l8b_l90_breadth,"GRPO, std-normalized",pass@4,0.89231
+big_l8b_l90_breadth,"GRPO, std-normalized",pass@8,0.88756
+big_l8b_l90_breadth,"GRPO, std-normalized","MaxRL, T = 16",0.94265
+big_l8b_l90_breadth,"GRPO, std-normalized","log p (MaxRL, TailRL)",0.86688
+big_l8b_l90_breadth,"GRPO, std-normalized",all@2,0.44319
+big_l8b_l90_breadth,pass@2,pass@4,0.91761
+big_l8b_l90_breadth,pass@2,pass@8,0.77944
+big_l8b_l90_breadth,pass@2,"MaxRL, T = 16",0.89185
+big_l8b_l90_breadth,pass@2,"log p (MaxRL, TailRL)",0.64764
+big_l8b_l90_breadth,pass@2,all@2,0.47009
+big_l8b_l90_breadth,pass@4,pass@8,0.95338
+big_l8b_l90_breadth,pass@4,"MaxRL, T = 16",0.98311
+big_l8b_l90_breadth,pass@4,"log p (MaxRL, TailRL)",0.81809
+big_l8b_l90_breadth,pass@4,all@2,0.17467
+big_l8b_l90_breadth,pass@8,"MaxRL, T = 16",0.97592
+big_l8b_l90_breadth,pass@8,"log p (MaxRL, TailRL)",0.91468
+big_l8b_l90_breadth,pass@8,all@2,0.03317
+big_l8b_l90_breadth,"MaxRL, T = 16","log p (MaxRL, TailRL)",0.88435
+big_l8b_l90_breadth,"MaxRL, T = 16",all@2,0.21881
+big_l8b_l90_breadth,"log p (MaxRL, TailRL)",all@2,0.01892

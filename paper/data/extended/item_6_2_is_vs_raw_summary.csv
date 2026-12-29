@@ -1,0 +1,14 @@
+quantity,value
+per-rollout cosine, median,0.994109
+per-rollout cosine, p5,0.988396
+per-rollout cosine, p1,0.981206
+per-rollout cosine, min,0.428277
+live prompts,14
+per-prompt GRPO cosine IS vs raw, median,0.997444
+per-prompt GRPO cosine IS vs raw, min,0.980339
+median B_q, IS stream,629.735
+median B_q, raw stream,621.95
+median A(16) cond, IS stream,0.138639
+median A(16) cond, raw stream,0.139347
+median A(16) uncond, IS stream,0.124718
+median A(16) uncond, raw stream,0.127994

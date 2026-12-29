@@ -1,0 +1,9 @@
+cell,n_prompts,depth,scale_a,R2
+big_q06_base_breadth_d1024,170,1024,75.4194,0.6580
+big_q06_l200_breadth_d1024,180,1024,12.1430,0.7793
+big_q17_base_breadth_d1024,214,1024,20.6525,0.8356
+big_q17_l200_breadth_d1024,196,1024,10.9178,0.7284
+big_q4b_base_breadth_d2048,225,2048,8.4694,0.6704
+big_q4b_l200_breadth_d2048,191,2048,13.4707,0.6858
+big_l8b_base_breadth,202,512,7.3652,0.7529
+big_l8b_l90_breadth,139,512,11.3472,0.4371

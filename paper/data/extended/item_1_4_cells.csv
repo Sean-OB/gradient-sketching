@@ -1,0 +1,23 @@
+cell,prompts,rollouts_min,rollouts_max,manifest_stream,sketch_arrays,sketch_layout,hash,generations,collection,manifest_rollouts_per_prompt
+llama-3.1-8b-instruct_base_breadth,256,512,512,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,flat,shard-local,1,breadth,512
+llama-3.1-8b-instruct_base_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+llama-3.1-8b-instruct_step20_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+llama-3.1-8b-instruct_step90_breadth,256,512,512,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,flat,shard-local,1,breadth,512
+llama-3.1-8b-instruct_step90_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-0.6b_base_breadth,256,1024,1024,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,flat,shard-local,2,breadth,1024
+qwen3-0.6b_base_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-0.6b_step200_breadth,256,1024,1024,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,flat,shard-local,2,breadth,1024
+qwen3-0.6b_step200_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-0.6b_step20_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-1.7b_base_breadth,256,1024,1024,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,flat,shard-local,2,breadth,1024
+qwen3-1.7b_base_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-1.7b_step200_breadth,256,1024,1024,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,flat,shard-local,2,breadth,1024
+qwen3-1.7b_step200_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-1.7b_step20_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-4b_base_breadth,256,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,flat,shard-local,4,breadth,2048
+qwen3-4b_base_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-4b_step200_breadth,256,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,flat,shard-local,4,breadth,2048
+qwen3-4b_step200_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-4b_step20_depth,16,2048,2048,"score gradient, token-level importance-sampling corrected (untruncated)",sketch,per-group,shard-local,1,depth,2048
+qwen3-4b_step20_scored_step21,16,2048,2048,"score gradient at step 21: sketch = token IS, sketch_raw = none, sketch_tis = token IS truncated at tis_clip",sketch;sketch_raw;sketch_tis,,shard-local,,,
+qwen3-4b_step21,16,2048,2048,"score gradient: sketch = token IS, sketch_raw = none",sketch;sketch_raw,,shard-local,,,

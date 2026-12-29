@@ -1,0 +1,71 @@
+cell,estimator,buckets_per_group,numbers_stored_per_trajectory,J_rel,J_abs,rms_err_per_pair,n_trajectories
+gram0p6b_run1,"sketch, all parameters",8,248,2.01895,5.70656,0.08987,64
+gram0p6b_run1,"sketch, all parameters",16,496,1.46977,4.15430,0.06542,64
+gram0p6b_run1,"sketch, all parameters",32,992,1.07949,3.05117,0.04805,64
+gram0p6b_run1,"sketch, all parameters",64,1984,0.79315,2.24183,0.03531,64
+gram0p6b_run1,"sketch, all parameters",128,3968,0.61459,1.73715,0.02736,64
+gram0p6b_run1,"sketch, all parameters",256,7936,0.49313,1.39384,0.02195,64
+gram0p6b_run1,"sketch, all parameters",512,15872,0.42392,1.19822,0.01887,64
+gram0p6b_run1,"sketch, all parameters",1024,31744,0.38801,1.09671,0.01727,64
+gram0p6b_run1,"lm_head, exact",,155582464,0.85925,2.42866,0.03825,64
+gram0p6b_run1,"last block, exact",,15730944,1.23040,3.47772,0.05477,64
+gram0p6b_e20_run1,"sketch, all parameters",8,248,0.46074,5.30448,0.08354,64
+gram0p6b_e20_run1,"sketch, all parameters",16,496,0.33177,3.81968,0.06015,64
+gram0p6b_e20_run1,"sketch, all parameters",32,992,0.25983,2.99148,0.04711,64
+gram0p6b_e20_run1,"sketch, all parameters",64,1984,0.19212,2.21191,0.03483,64
+gram0p6b_e20_run1,"sketch, all parameters",128,3968,0.15048,1.73243,0.02728,64
+gram0p6b_e20_run1,"sketch, all parameters",256,7936,0.12240,1.40920,0.02219,64
+gram0p6b_e20_run1,"sketch, all parameters",512,15872,0.09901,1.13987,0.01795,64
+gram0p6b_e20_run1,"sketch, all parameters",1024,31744,0.08833,1.01695,0.01602,64
+gram0p6b_e20_run1,"lm_head, exact",,155582464,0.36691,4.22421,0.06653,64
+gram0p6b_e20_run1,"last block, exact",,15730944,0.47418,5.45924,0.08597,64
+gram0p6b_l200_run1,"sketch, all parameters",8,248,2.59970,5.78290,0.09107,64
+gram0p6b_l200_run1,"sketch, all parameters",16,496,1.87861,4.17887,0.06581,64
+gram0p6b_l200_run1,"sketch, all parameters",32,992,1.37294,3.05404,0.04810,64
+gram0p6b_l200_run1,"sketch, all parameters",64,1984,1.02500,2.28006,0.03591,64
+gram0p6b_l200_run1,"sketch, all parameters",128,3968,0.78067,1.73656,0.02735,64
+gram0p6b_l200_run1,"sketch, all parameters",256,7936,0.64432,1.43326,0.02257,64
+gram0p6b_l200_run1,"sketch, all parameters",512,15872,0.55172,1.22727,0.01933,64
+gram0p6b_l200_run1,"sketch, all parameters",1024,31744,0.49992,1.11205,0.01751,64
+gram0p6b_l200_run1,"lm_head, exact",,155582464,1.38434,3.07940,0.04850,64
+gram0p6b_l200_run1,"last block, exact",,15730944,1.89799,4.22199,0.06649,64
+gram1p7b_l200_run1,"sketch, all parameters",8,248,3.64190,9.84849,0.15510,64
+gram1p7b_l200_run1,"sketch, all parameters",16,496,2.76348,7.47304,0.11769,64
+gram1p7b_l200_run1,"sketch, all parameters",32,992,1.99090,5.38383,0.08479,64
+gram1p7b_l200_run1,"sketch, all parameters",64,1984,1.52234,4.11675,0.06483,64
+gram1p7b_l200_run1,"sketch, all parameters",128,3968,1.16443,3.14886,0.04959,64
+gram1p7b_l200_run1,"sketch, all parameters",256,7936,0.92063,2.48957,0.03921,64
+gram1p7b_l200_run1,"sketch, all parameters",512,15872,0.79211,2.14204,0.03373,64
+gram1p7b_l200_run1,"sketch, all parameters",1024,31744,0.71224,1.92605,0.03033,64
+gram1p7b_l200_run1,"lm_head, exact",,311164928,1.44651,3.91167,0.06160,64
+gram1p7b_l200_run1,"last block, exact",,50336000,1.49514,4.04319,0.06367,64
+gram4b_base_run1,"sketch, all parameters",8,312,1.77484,6.76501,0.10654,64
+gram4b_base_run1,"sketch, all parameters",16,624,1.29755,4.94576,0.07789,64
+gram4b_base_run1,"sketch, all parameters",32,1248,0.90361,3.44421,0.05424,64
+gram4b_base_run1,"sketch, all parameters",64,2496,0.63741,2.42955,0.03826,64
+gram4b_base_run1,"sketch, all parameters",128,4992,0.45754,1.74398,0.02747,64
+gram4b_base_run1,"sketch, all parameters",256,9984,0.33232,1.26669,0.01995,64
+gram4b_base_run1,"sketch, all parameters",512,19968,0.25510,0.97236,0.01531,64
+gram4b_base_run1,"sketch, all parameters",1024,39936,0.20444,0.77927,0.01227,64
+gram4b_base_run1,"lm_head, exact",,388956160,0.84303,3.21333,0.05061,64
+gram4b_base_run1,"last block, exact",,100930816,0.96753,3.68787,0.05808,64
+gram4b_l200_run2,"sketch, all parameters",8,312,2.77799,5.72578,0.09017,64
+gram4b_l200_run2,"sketch, all parameters",16,624,1.93212,3.98234,0.06272,64
+gram4b_l200_run2,"sketch, all parameters",32,1248,1.39657,2.87850,0.04533,64
+gram4b_l200_run2,"sketch, all parameters",64,2496,1.00572,2.07290,0.03265,64
+gram4b_l200_run2,"sketch, all parameters",128,4992,0.73929,1.52376,0.02400,64
+gram4b_l200_run2,"sketch, all parameters",256,9984,0.58193,1.19943,0.01889,64
+gram4b_l200_run2,"sketch, all parameters",512,19968,0.46431,0.95701,0.01507,64
+gram4b_l200_run2,"sketch, all parameters",1024,39936,0.38937,0.80254,0.01264,64
+gram4b_l200_run2,"lm_head, exact",,388956160,1.40109,2.88781,0.04548,64
+gram4b_l200_run2,"last block, exact",,100930816,1.93382,3.98583,0.06277,64
+gram8b_l90_run1,"sketch, all parameters",8,280,3.35780,3.31427,0.10523,32
+gram8b_l90_run1,"sketch, all parameters",16,560,2.51801,2.48537,0.07891,32
+gram8b_l90_run1,"sketch, all parameters",32,1120,1.93965,1.91450,0.06079,32
+gram8b_l90_run1,"sketch, all parameters",64,2240,1.38956,1.37154,0.04355,32
+gram8b_l90_run1,"sketch, all parameters",128,4480,0.99545,0.98254,0.03120,32
+gram8b_l90_run1,"sketch, all parameters",256,8960,0.74082,0.73121,0.02322,32
+gram8b_l90_run1,"sketch, all parameters",512,17920,0.58853,0.58090,0.01844,32
+gram8b_l90_run1,"sketch, all parameters",1024,35840,0.46306,0.45705,0.01451,32
+gram8b_l90_run1,"lm_head, exact",,525336576,1.29763,1.28081,0.04067,32
+gram8b_l90_run1,"last block, exact",,218112000,1.83326,1.80949,0.05745,32

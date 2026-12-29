@@ -1,0 +1,11 @@
+cell,estimator,buckets_per_group,numbers_stored,J_rel,J_rel_lo95,J_rel_hi95,J_abs,rms_err_per_pair
+gram8b_l90_run1,"all parameters, sketched",8,280,3.3578,1.8996,4.8160,3.3143,0.10523
+gram8b_l90_run1,"all parameters, sketched",16,560,2.5180,1.4224,3.6137,2.4854,0.07891
+gram8b_l90_run1,"all parameters, sketched",32,1120,1.9396,1.1159,2.7634,1.9145,0.06079
+gram8b_l90_run1,"all parameters, sketched",64,2240,1.3896,0.7959,1.9832,1.3715,0.04355
+gram8b_l90_run1,"all parameters, sketched",128,4480,0.9954,0.5939,1.3970,0.9825,0.03120
+gram8b_l90_run1,"all parameters, sketched",256,8960,0.7408,0.4450,1.0367,0.7312,0.02322
+gram8b_l90_run1,"all parameters, sketched",512,17920,0.5885,0.3484,0.8287,0.5809,0.01844
+gram8b_l90_run1,"all parameters, sketched",1024,35840,0.4631,0.2668,0.6593,0.4571,0.01451
+gram8b_l90_run1,"LM head, exact",,525336576,1.2976,,,1.2808,0.04067
+gram8b_l90_run1,"last block, exact",,218112000,1.8333,,,1.8095,0.05745

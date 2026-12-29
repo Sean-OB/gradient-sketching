@@ -1,0 +1,97 @@
+cell,model,stage,family,numbers_stored,J_gram,ci_lo,ci_hi,ceiling_exact,subset_params
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,all groups,248,2.5997,2.3036,2.8958,0.0000,751632384
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,all groups,496,1.8786,1.6472,2.1100,0.0000,751632384
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,all groups,992,1.3729,1.2153,1.5306,0.0000,751632384
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,all groups,1984,1.0250,0.9115,1.1385,0.0000,751632384
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,all groups,3968,0.7807,0.6929,0.8684,0.0000,751632384
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,all groups,7936,0.6443,0.5712,0.7174,0.0000,751632384
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,all groups,15872,0.5517,0.4909,0.6125,0.0000,751632384
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,all groups,31744,0.4999,0.4421,0.5578,0.0000,751632384
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,lm_head only,8,10.1430,9.0009,11.2852,1.3843,155582464
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,lm_head only,16,7.1772,6.3814,7.9729,1.3843,155582464
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,lm_head only,32,5.1312,4.6040,5.6583,1.3843,155582464
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,lm_head only,64,3.8103,3.4059,4.2147,1.3843,155582464
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,lm_head only,128,2.8418,2.5387,3.1450,1.3843,155582464
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,lm_head only,256,2.2575,2.0175,2.4974,1.3843,155582464
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,lm_head only,512,1.8476,1.6669,2.0284,1.3843,155582464
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,lm_head only,1024,1.6485,1.4908,1.8061,1.3843,155582464
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,last block only,8,9.9679,8.9427,10.9932,1.8980,15730944
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,last block only,16,7.1563,6.3466,7.9660,1.8980,15730944
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,last block only,32,5.1922,4.6252,5.7593,1.8980,15730944
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,last block only,64,4.0053,3.6016,4.4089,1.8980,15730944
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,last block only,128,3.2353,2.9167,3.5539,1.8980,15730944
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,last block only,256,2.6512,2.3938,2.9086,1.8980,15730944
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,last block only,512,2.3148,2.0945,2.5350,1.8980,15730944
+gram0p6b_l200_run1,Qwen3-0.6B,step 200,last block only,1024,2.2029,1.9812,2.4246,1.8980,15730944
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,all groups,248,3.6419,3.1997,4.0841,0.0000,2031739904
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,all groups,496,2.7635,2.4513,3.0757,0.0000,2031739904
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,all groups,992,1.9909,1.7786,2.2032,0.0000,2031739904
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,all groups,1984,1.5223,1.3694,1.6753,0.0000,2031739904
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,all groups,3968,1.1644,1.0395,1.2893,0.0000,2031739904
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,all groups,7936,0.9206,0.8257,1.0155,0.0000,2031739904
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,all groups,15872,0.7921,0.7021,0.8821,0.0000,2031739904
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,all groups,31744,0.7122,0.6368,0.7877,0.0000,2031739904
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,lm_head only,8,8.3787,7.5250,9.2324,1.4465,311164928
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,lm_head only,16,6.0085,5.4011,6.6159,1.4465,311164928
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,lm_head only,32,4.2837,3.8361,4.7312,1.4465,311164928
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,lm_head only,64,3.2031,2.8535,3.5528,1.4465,311164928
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,lm_head only,128,2.4913,2.2146,2.7681,1.4465,311164928
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,lm_head only,256,2.0279,1.7965,2.2592,1.4465,311164928
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,lm_head only,512,1.7487,1.5625,1.9350,1.4465,311164928
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,lm_head only,1024,1.6178,1.4329,1.8028,1.4465,311164928
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,last block only,8,8.4081,7.5153,9.3010,1.4951,50336000
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,last block only,16,6.0933,5.5270,6.6595,1.4951,50336000
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,last block only,32,4.3498,3.9271,4.7725,1.4951,50336000
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,last block only,64,3.2123,2.8742,3.5504,1.4951,50336000
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,last block only,128,2.5696,2.2977,2.8415,1.4951,50336000
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,last block only,256,2.0924,1.8812,2.3035,1.4951,50336000
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,last block only,512,1.8337,1.6453,2.0220,1.4951,50336000
+gram1p7b_l200_run1,Qwen3-1.7B,step 200,last block only,1024,1.7072,1.5309,1.8835,1.4951,50336000
+gram4b_l200_run2,Qwen3-4B,step 200,all groups,312,2.7780,2.3978,3.1582,0.0000,4411424256
+gram4b_l200_run2,Qwen3-4B,step 200,all groups,624,1.9321,1.6708,2.1934,0.0000,4411424256
+gram4b_l200_run2,Qwen3-4B,step 200,all groups,1248,1.3966,1.2036,1.5895,0.0000,4411424256
+gram4b_l200_run2,Qwen3-4B,step 200,all groups,2496,1.0057,0.8766,1.1348,0.0000,4411424256
+gram4b_l200_run2,Qwen3-4B,step 200,all groups,4992,0.7393,0.6409,0.8377,0.0000,4411424256
+gram4b_l200_run2,Qwen3-4B,step 200,all groups,9984,0.5819,0.5026,0.6613,0.0000,4411424256
+gram4b_l200_run2,Qwen3-4B,step 200,all groups,19968,0.4643,0.4055,0.5231,0.0000,4411424256
+gram4b_l200_run2,Qwen3-4B,step 200,all groups,39936,0.3894,0.3398,0.4389,0.0000,4411424256
+gram4b_l200_run2,Qwen3-4B,step 200,lm_head only,8,11.0077,9.5989,12.4164,1.4011,388956160
+gram4b_l200_run2,Qwen3-4B,step 200,lm_head only,16,7.9094,6.8760,8.9429,1.4011,388956160
+gram4b_l200_run2,Qwen3-4B,step 200,lm_head only,32,5.5996,4.8445,6.3548,1.4011,388956160
+gram4b_l200_run2,Qwen3-4B,step 200,lm_head only,64,4.1401,3.6194,4.6608,1.4011,388956160
+gram4b_l200_run2,Qwen3-4B,step 200,lm_head only,128,3.1008,2.7256,3.4760,1.4011,388956160
+gram4b_l200_run2,Qwen3-4B,step 200,lm_head only,256,2.3773,2.0685,2.6861,1.4011,388956160
+gram4b_l200_run2,Qwen3-4B,step 200,lm_head only,512,1.9640,1.7025,2.2255,1.4011,388956160
+gram4b_l200_run2,Qwen3-4B,step 200,lm_head only,1024,1.7428,1.5158,1.9699,1.4011,388956160
+gram4b_l200_run2,Qwen3-4B,step 200,last block only,8,11.0711,9.7228,12.4193,1.9338,100930816
+gram4b_l200_run2,Qwen3-4B,step 200,last block only,16,8.2997,7.3023,9.2972,1.9338,100930816
+gram4b_l200_run2,Qwen3-4B,step 200,last block only,32,5.9659,5.1701,6.7617,1.9338,100930816
+gram4b_l200_run2,Qwen3-4B,step 200,last block only,64,4.4643,3.8523,5.0763,1.9338,100930816
+gram4b_l200_run2,Qwen3-4B,step 200,last block only,128,3.3922,2.9213,3.8631,1.9338,100930816
+gram4b_l200_run2,Qwen3-4B,step 200,last block only,256,2.8163,2.4616,3.1709,1.9338,100930816
+gram4b_l200_run2,Qwen3-4B,step 200,last block only,512,2.4881,2.1635,2.8128,1.9338,100930816
+gram4b_l200_run2,Qwen3-4B,step 200,last block only,1024,2.3001,2.0109,2.5893,1.9338,100930816
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,all groups,280,3.3578,1.8996,4.8160,0.0000,8030261248
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,all groups,560,2.5180,1.4224,3.6137,0.0000,8030261248
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,all groups,1120,1.9396,1.1159,2.7634,0.0000,8030261248
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,all groups,2240,1.3896,0.7959,1.9832,0.0000,8030261248
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,all groups,4480,0.9954,0.5939,1.3970,0.0000,8030261248
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,all groups,8960,0.7408,0.4450,1.0367,0.0000,8030261248
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,all groups,17920,0.5885,0.3484,0.8287,0.0000,8030261248
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,all groups,35840,0.4631,0.2668,0.6593,0.0000,8030261248
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,lm_head only,8,11.3048,6.2402,16.3694,1.2976,525336576
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,lm_head only,16,8.1891,4.5567,11.8215,1.2976,525336576
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,lm_head only,32,5.9004,3.3091,8.4918,1.2976,525336576
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,lm_head only,64,4.2643,2.3969,6.1316,1.2976,525336576
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,lm_head only,128,3.1653,1.8197,4.5109,1.2976,525336576
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,lm_head only,256,2.5036,1.5188,3.4883,1.2976,525336576
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,lm_head only,512,1.9568,1.2558,2.6577,1.2976,525336576
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,lm_head only,1024,1.6148,1.1277,2.1020,1.2976,525336576
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,last block only,8,11.2711,6.4011,16.1411,1.8333,218112000
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,last block only,16,8.0253,4.3354,11.7153,1.8333,218112000
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,last block only,32,5.8946,3.2246,8.5646,1.8333,218112000
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,last block only,64,4.2611,2.4549,6.0672,1.8333,218112000
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,last block only,128,3.2046,1.8558,4.5533,1.8333,218112000
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,last block only,256,2.6021,1.5675,3.6367,1.8333,218112000
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,last block only,512,2.1387,1.3256,2.9517,1.8333,218112000
+gram8b_l90_run1,Llama-3.1-8B-Instruct,step 90,last block only,1024,2.0291,1.3557,2.7024,1.8333,218112000
