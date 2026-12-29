@@ -1,4 +1,5 @@
-"""Items 7.2-7.6, 7.8-7.10 on one full-scale trace.
+"""Data-driven nulls and step statistics of one full-scale trace (Tables 18 and 19, Appendix H), in
+parts 7.2-7.10; part 7.4 writes <trace>_lagcos.csv, shipped as paper/data/extended/item_7_4_lagcos_*.csv.
 
     python traj_nulls.py <trace.npz> <outdir> [--draws 1000]
 

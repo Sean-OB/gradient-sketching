@@ -149,7 +149,7 @@ run on the shipped CSVs, and `cellpass.py` and `finite_group.py` also run on a c
 sqrt(v_hat)), which the traces in `data/mini/traces/` do not carry.
 
 Paper locations follow the paper's numbering; scripts are in `analysis/extended/` unless a path is
-given. "None" marks a file that no script in this repository produces.
+given.
 
 | data (`paper/data/extended/`) | contents | paper | script |
 |---|---|---|---|
@@ -157,7 +157,6 @@ given. "None" marks a file that no script in this repository produces.
 | (`../s1q3_objectives_print.csv`, `../s1q3_f2_grid.csv`) | cosines between objectives, split-half reliability on the diagonal, unreliable objectives hatched | Figure 4 | `figures/extended/fig4_marked.py` |
 | (`../s1q3_f1_grid.csv`, `../s1q3_f4_grid.csv`, `../s1q3_f2_grid.csv`) | the same for every model and checkpoint | Figures 14 and 15 | `figures/extended/fig_grids_marked.py` |
 | `item_0_1_sanity.csv` | published values recomputed from the full-scale cells with the released functions; its "Table 17" rows check `../s1q3_f1_grid.csv`, the data of Figure 14 | check, not in the paper | `cellpass.py`, `aggregate.py` |
-| `item_1_1_*.csv`, `item_1_x_release_prompt_id_map.csv` | the probe prompts are DeepMath-103K rows of the probed runs' training file; released prompt ids against prompt-file rows | Table 3, Appendix B.2 | none |
 | `item_1_4_cells.csv` | the full-scale cells: prompts, rollouts, stream, sketch layout | Table 3, Appendix C.1 | `logp_stream.py` |
 | `item_2_1_noise_scale.csv`, `item_2_2_median_uncertainty.csv`, `item_2_4_unresolved_lower_bound.csv` | median noise scale, its 95% interval, unresolved prompts and lower bounds on their noise scale | Table 8, Appendix D.1 | `cellpass.py`, `aggregate.py` |
 | `item_2_3_pool_size.csv` | median noise scale from the first half of each prompt's pool | Appendix D.1 | `cellpass.py`, `aggregate.py` |
@@ -167,29 +166,17 @@ given. "None" marks a file that no script in this repository produces.
 | `item_2_9_*.csv` | crossings of cosine 0.5 and noise scales for each baseline | Table 14 (last two blocks) | `depth_post.py` |
 | `item_2_10_adam_metric.csv` | noise scales in the Adam-preconditioned metric | not in the paper | `raw_cells.py` (part `adam`) |
 | `item_3_1_*.csv` | baselines on the 256-prompt collection at 8, 16 and 32 rollouts per prompt | Table 15(b) | `baselines_breadth.py`, `agg2.py` |
-| `item_3_2_cispo_observer_cosines.csv` | CISPO runs | not in the paper | none |
 | `item_4_1_maxrl_order.csv` | MaxRL truncated at T = 15 against T = 16 | Appendix G.2 | `cellpass.py`, `aggregate.py` |
 | `item_4_2_finite_group_maxrl.csv` | finite-group MaxRL estimators against their targets | Appendix G.2 | `finite_group.py` |
 | `item_4_3_crosshalf.csv` | noise-corrected cosines between objectives (32 random half splits) | Table 17 | `cellpass.py`, `aggregate.py` |
 | `item_4_4_predicted_reliability.csv` | split-half reliability of each objective predicted as in Appendix A.6, against the measured value | Appendix A.6, Table 16 | `agg2.py` |
-| `item_5_1_*.csv` | one step of staleness: agreement with the on-policy target, gradient norm removed by each rule, contrasts | Appendix I | none |
 | `item_5_2_stale_ratio.csv`, `item_5_3_*.csv` | sequence and token ratios between the step-21 policy and the step-20 sampler; shard check | Appendix I | `logp_stream.py`, `raw_cells.py` |
 | `item_6_1_logp_gap.csv`, `item_6_2_*.csv`, `item_6_3_token_logw.csv` | gap between trainer and sampler log-probabilities; importance-weighted against raw stream; token log-weights | Appendix B.2 (sketched stream) | `logp_stream.py`, `raw_cells.py` |
-| `item_7_1_null_repro.csv` | the simulated null, recomputed | Table 18 | none |
-| `item_7_2_empirical_nulls.csv` | data-driven and batch-sign nulls | Table 18, Appendix H | none (summary of `traj_nulls.py` output) |
-| `item_7_3_ema_vs_upd.csv` | the recorded update against the update rebuilt from `g_v` | Appendix H | none (summary of `traj_nulls.py` output) |
 | `item_7_4_lagcos_<trace>.csv` | cosines between steps by lag, within and across rollout batches | Appendix H | `traj_nulls.py` (its `<trace>_lagcos.csv`) |
-| `item_7_5_horizons.csv` | R and the data-driven null at other horizons and after the warmup | Table 19 | none (summary of `traj_nulls.py` output) |
-| `item_7_6_power.csv` | R with a constant direction added to the sign-flipped stream | Table 19, Appendix H | none (summary of `traj_nulls.py` output) |
-| `item_7_7_*.csv` | full-scale outputs of `figures/s0_path.py` and the `figures/s2_*` scripts | Tables 4 and 18; the rest not in the paper | none |
-| `item_7_8_sketch_se.csv` | R over 100 re-sketchings of the recorded updates | Appendix H | none (summary of `traj_nulls.py` output) |
-| `item_7_9_participation_ratio.csv` | effective dimension (participation ratio) of the step noise | Appendix H | none (summary of `traj_nulls.py` output) |
-| `item_7_10_grad_clip.csv` | share of steps with active gradient clipping | Section 5 | none (summary of `traj_nulls.py` output) |
 | `item_7_11_weight_decay.csv` | decoupled weight decay against the Adam-only path | Appendix B.4 | `weight_decay.py`; `decay_null_shift.py` prints the shifts in R from it |
 | `item_8_2_traced_rewards.csv` | reward and clip curves of the traced runs | not in the paper | `rewards.py` |
-| `item_9_1_nstar_prediction.csv` | predicted best rollouts per prompt against the Monte Carlo optimum | Table 11 | none |
 
-The SFT traces in the `item_7_*` files (`qwen3-1.7b_sft_*`) belong to runs that are not in the paper.
+The SFT traces among the `item_7_4` files (`qwen3-1.7b_sft_*`) belong to runs that are not in the paper.
 
 ## Reproducing the paper
 

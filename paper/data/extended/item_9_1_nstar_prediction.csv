@@ -1,9 +1,0 @@
-cell,live_prompts,Bbar,rho,n_star_predicted,n_star_mc_median,n_star_mc_min,n_star_mc_max,budgets_compared,E_cos_at_prediction_over_best_median,E_cos_at_prediction_over_best_min
-big_q06_base_breadth,143,6198,0.1375,85.8,28,16,128,18,0.9591,0.9204
-big_q06_l200_breadth,164,906,0.0049,31.2,16,8,32,17,0.9872,0.9555
-big_q17_base_breadth,204,1602,0.1629,44.7,24,16,24,17,0.9794,0.9605
-big_q17_l200_breadth,183,287,0.0036,18.0,12,8,16,15,0.9977,0.9596
-big_q4b_base_breadth,210,1138,0.2239,39.3,16,12,24,17,0.9763,0.9540
-big_q4b_l200_breadth,173,366,0.0044,20.2,14,12,32,16,0.9939,0.9611
-big_l8b_base_breadth,202,1047,0.0728,34.6,16,12,24,17,0.9820,0.9542
-big_l8b_l90_breadth,139,587,0.0041,25.3,16,4,32,16,0.9809,0.9570
