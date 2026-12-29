@@ -38,7 +38,7 @@ def noise_from(G, c):
 
 
 def halves_noise(G, c, reps, rng):
-    """prompt_noise on `reps` random halves drawn without replacement (vectorised, same formula)."""
+    """prompt_noise on `reps` random halves drawn without replacement (vectorized, same formula)."""
     n = len(c)
     h = n // 2
     idx = np.stack([rng.permutation(n)[:h] for _ in range(reps)])          # (reps, h)

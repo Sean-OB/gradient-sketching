@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Two SFT runs (not used in the paper; no SFT traces are shipped) on one node of 8 GPUs, with the optimiser trace on (gradsketch.trace):
+# Two SFT runs (not used in the paper; no SFT traces are shipped) on one node of 8 GPUs, with the optimizer trace on (gradsketch.trace):
 #   ARM=tulu          the Tulu 3 SFT mixture, first 200k rows, cross-entropy on the last assistant
 #                     turn, sequences cut at 2048 tokens
 #   ARM=teacher_data  the data of the next arm: K samples of every training prompt from TEACHER,
 #                     verified, the correct ones kept with their raw token ids (teacher_positives.py)
 #   ARM=teacher       cross-entropy on those responses (prompt tokens masked), up to 10240 tokens
-# Both SFT arms: Qwen3-1.7B-Base, 1600 optimiser steps of 512 sequences, AdamW lr 1e-6 after 160
+# Both SFT arms: Qwen3-1.7B-Base, 1600 optimizer steps of 512 sequences, AdamW lr 1e-6 after 160
 # warmup steps then constant, betas (0.9, 0.999), weight decay 0.1, gradient clipping at 1.0.
 # Run from the patched SkyRL checkout:  ARM=... bash <release>/collect/sft.sh [extra key=value overrides]
 # Writes <OUT>/gradsketch/trace.npz (teacher_data: <OUT>/positives/part_*.parquet).

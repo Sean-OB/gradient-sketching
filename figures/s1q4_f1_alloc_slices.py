@@ -58,7 +58,7 @@ def surface_for(data, name, out, designs=500, nsplit=6):
 
 
 def pick(sl, want):
-    """The wanted budgets, each replaced by the nearest realised one if the grid misses it."""
+    """The wanted budgets, each replaced by the nearest realized one if the grid misses it."""
     out = []
     for b in want:
         c = b if b in sl else min(sl, key=lambda x: abs(np.log(x) - np.log(b)))

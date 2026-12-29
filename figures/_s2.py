@@ -10,7 +10,7 @@ from gradgeom.plot import AQUA, BLUE, ORANGE, RAMP
 GRID = ["qwen3-4b_grpo_online", "qwen3-4b_positives_online", "qwen3-4b_grpo_offline",
         "qwen3-4b_positives_offline"]
 RUNS = GRID + ["qwen3-1.7b_grpo_online", "qwen3-0.6b_grpo_online"]
-# colour = objective, line style = online (solid) or offline (dashed); lightness = model size
+# color = objective, line style = online (solid) or offline (dashed); lightness = model size
 STYLE = {"qwen3-4b_grpo_online": (BLUE, "-"), "qwen3-4b_positives_online": (ORANGE, "-"),
          "qwen3-4b_grpo_offline": (BLUE, "--"), "qwen3-4b_positives_offline": (ORANGE, "--"),
          "qwen3-1.7b_grpo_online": (RAMP[4], "-"), "qwen3-0.6b_grpo_online": (RAMP[0], "-")}

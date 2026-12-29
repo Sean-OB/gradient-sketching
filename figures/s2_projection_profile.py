@@ -3,7 +3,7 @@
     python -m figures.s2_projection_profile --data data/mini --out results
 
 Left: p(s) - s/T, with p(s) the displacement along the run's own base-to-final axis at step s,
-normalised to end at 1, at a matched T. A random walk, with or without a constant drift, gives 0
+normalized to end at 1, at a matched T. A random walk, with or without a constant drift, gives 0
 in expectation; above 0 is front-loaded, below back-loaded. Right: the anchored area under p
 minus 1/2 with the endpoint moved to t, i.e. what the left panel gives had the run stopped at t.
 """
@@ -36,7 +36,7 @@ def main():
     for axis in (ax, bx):
         axis.axhline(0, color=GREY, lw=0.6)
     style(ax, "fraction of the run, s / T", "p(s) - s / T")
-    style(bx, "endpoint t (optimiser steps)", "area under p - 1/2")
+    style(bx, "endpoint t (optimizer steps)", "area under p - 1/2")
     fig.legend(*ax.get_legend_handles_labels(), loc="outside lower center", ncol=3)
     save(fig, out / "s2_projection_profile", rows, ["run", "panel", "x", "y"])
 

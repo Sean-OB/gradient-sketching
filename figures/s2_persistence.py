@@ -2,7 +2,7 @@
 
     python -m figures.s2_persistence --data data/mini --out results
 
-Cosine between the mean raw gradients of two adjacent, disjoint windows of L optimiser steps,
+Cosine between the mean raw gradients of two adjacent, disjoint windows of L optimizer steps,
 after the first 320 steps (twice the warmup), over each run's whole trace. A direction that
 survives averaging is what makes a path straight.
 """
@@ -31,7 +31,7 @@ def main():
     ax.set_xticks(LENGTHS)
     ax.set_xticklabels([str(k) for k in LENGTHS])
     ax.minorticks_off()
-    style(ax, "window length L (optimiser steps)", "cosine between adjacent windows")
+    style(ax, "window length L (optimizer steps)", "cosine between adjacent windows")
     fig.legend(*ax.get_legend_handles_labels(), loc="outside right center")
     save(fig, out / "s2_persistence", rows, ["run", "window_steps", "persistence"])
 

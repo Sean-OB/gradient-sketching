@@ -1,4 +1,4 @@
-"""Geometry of an optimiser trajectory, from per-step count-sketches and exact norms.
+"""Geometry of an optimizer trajectory, from per-step count-sketches and exact norms.
 
 The sketch is linear, so the sketched displacement after k steps is the sum of the sketched steps
 -lr_t upd_t. Each step is rescaled to its exact length lr_t ||upd_t||, so the sketch supplies only
@@ -113,7 +113,7 @@ def persistence(X: np.ndarray, lengths=(1, 4, 16, 64, 256), skip: int = 320) -> 
 def alignment(X: np.ndarray, u: np.ndarray) -> np.ndarray:
     """Cosine of each step's displacement direction -x_t with the unit vector u.
 
-    The optimiser displaces by -lr upd and descends along -g, so this is positive for a step
+    The optimizer displaces by -lr upd and descends along -g, so this is positive for a step
     that moves toward u.
     """
     X = X.astype(np.float64)
@@ -179,7 +179,7 @@ def noise_scale(trace: Trace, stream: str = "g", lengths=(8, 16, 32, 64),
                 skip: int = 20) -> dict | None:
     """Gradient noise scale B_simple = tr(Sigma) / |G|^2 (McCandlish et al. 2018), in prompts.
 
-    Each rollout batch is split into disjoint minibatches, one per optimiser step, so the mean
+    Each rollout batch is split into disjoint minibatches, one per optimizer step, so the mean
     gradient over a batch is a full-batch gradient. For iid batches of B prompts, the cosine
     between the means of two adjacent windows of L batches is 1 / (1 + B_simple / (L B)): 1/cos
     is linear in 1/L with slope B_simple / B and intercept 1, and the fit tests the model.
@@ -205,7 +205,7 @@ def held_out_alignment(trace: Trace, pair=("g", "m"), windows=(8, 16, 32), skip:
     """How well three candidate directions predict the mean gradient of a later, disjoint window.
 
     Per rollout batch t (batch means of each stream), the reference is the mean of pair[0] over
-    batches t + gap .. t + gap + W - 1. Candidates: the batch's own pair[0], the optimiser's
+    batches t + gap .. t + gap + W - 1. Candidates: the batch's own pair[0], the optimizer's
     averaged stream pair[1] (m for raw space, upd for Adam space, with pair[0] = g_v), and the
     trailing mean of pair[0] over batches t - W + 1 .. t (at least 4 of them).
     """

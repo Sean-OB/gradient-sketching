@@ -1,7 +1,7 @@
 """The two data types every analysis reads, stored as plain .npz files.
 
 Cell   per-trajectory gradient sketches of one checkpoint on a fixed prompt set
-Trace  per-optimiser-step sketches of one training run, with exact per-group norms
+Trace  per-optimizer-step sketches of one training run, with exact per-group norms
 
 Arrays of a cell file (n trajectories, G parameter groups, D sketch coordinates):
 
@@ -18,7 +18,7 @@ Arrays of a cell file (n trajectories, G parameter groups, D sketch coordinates)
     manifest    json       groups, dims (buckets per group), params (parameters per group), model,
                            stage, stream, hash seeds
 
-Arrays of a trace file (T optimiser steps):
+Arrays of a trace file (T optimizer steps):
 
     lr, wd      (T,)       learning rate and weight decay applied at each step
     clip        (T,)       gradient-norm clipping coefficient, min(1, max_norm / |g|)
@@ -26,7 +26,7 @@ Arrays of a trace file (T optimiser steps):
     <s>_grp     (T, D')    per-group sketch of stream s, groups concatenated as in the manifest
     sq_<s>      (T, G)     exact squared norm of stream s per group
     anchors     json       exact references from checkpoints, see analysis.path_consistency
-    manifest    json       as for a cell, plus the optimiser and the number of optimiser steps per
+    manifest    json       as for a cell, plus the optimizer and the number of optimizer steps per
                            rollout batch
 
 Group names: embed, layer_<i> (or layer_<i>.attn / .mlp / .norm), final_norm, lm_head. A step moves

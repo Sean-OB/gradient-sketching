@@ -1,5 +1,5 @@
 """Main-text Figure 2 (cross-prompt Gram at base and step 200 + per-prompt reliability), redrawn with the
-two heatmaps adjacent and larger, and larger panel text. Same data, encodings and colour scale as the
+two heatmaps adjacent and larger, and larger panel text. Same data, encodings and color scale as the
 pipeline's s1q2_f1_row_print (shared diverging limit = base 99% |off-diagonal| quantile; pass-rate strip;
 masked diagonal); panel (c) is drawn by the pipeline's own s1q1_f1_reliability_curves.one().
 
@@ -79,7 +79,7 @@ def plot():
         cb.outline.set_visible(False)
         fig.text((x0 + S_ + GAP / 2) / W, 0.02 / H, "prompts, ordered by pass rate", ha="center",
                  va="bottom", color=P.INK2)
-        # panel (c): place after measuring the colour bar's labels
+        # panel (c): place after measuring the color bar's labels
         axr = fig.add_axes([0.8, yb / H, 0.15, S_ / H])
         P.ax_style(axr, "rollouts per prompt", "E[cos]")
         R.one(axr, S.HERO)

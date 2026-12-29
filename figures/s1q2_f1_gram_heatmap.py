@@ -1,7 +1,7 @@
 """S1-Q2-F1: cosine Gram of the per-prompt GRPO gradients, prompts with both outcomes only.
 
 Hero (Qwen3-4B base and step 200): ordered by pass rate with the pass rate drawn above, and ordered
-along the Fiedler vector (`_spectral`); symmetric colour scale at the 99th percentile of |cos|,
+along the Fiedler vector (`_spectral`); symmetric color scale at the 99th percentile of |cos|,
 diagonal masked. Grid: every breadth checkpoint on one shared scale, and `_perpanel` with each
 panel on its own. Off-diagonal statistics per panel go to CSV.
 

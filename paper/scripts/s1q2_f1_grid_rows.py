@@ -1,10 +1,10 @@
-"""Appendix cross-prompt Gram grid, models as rows: base and trained checkpoint on ONE shared colour scale
+"""Appendix cross-prompt Gram grid, models as rows: base and trained checkpoint on ONE shared color scale
 (the collapse of coherence shows as fading), plus the trained checkpoint again on its OWN scale (its own 99%
 |off-diagonal| quantile), which shows whether the residual cosines have structure or are unstructured noise.
 
 Data and encodings from the pipeline's s1q2_f1_grid.py (matrix(): per-prompt GRPO gradients at full pool depth,
 flat sketch D = 4,096, prompts with both outcomes, sorted by pass rate, diagonal masked; pass-rate strip above).
-Writes out/s1q2_f1_grid.{png,pdf} and out/s1q2_f1_grid_rows.csv (colour limits and summaries per panel);
+Writes out/s1q2_f1_grid.{png,pdf} and out/s1q2_f1_grid_rows.csv (color limits and summaries per panel);
 --install copies the PNG over figures/0922_figures/s1q2_f1_grid.png (pipeline version backed up in out/).
 """
 import csv
@@ -102,7 +102,7 @@ def plot():
                                  f"{(off > 0).mean():.4f}", f"{1 / np.sqrt(GR.WIDTH):.5f}"])
             fig.text(0.02 / W, (y + S / 2) / H, MODELS[key], rotation=90, ha="left", va="center",
                      color=P.INK, fontsize=8)
-        # one shared colour bar for the first two columns, spanning all rows
+        # one shared color bar for the first two columns, spanning all rows
         ytop = BOT + (n - 1) * (STRIP + SPAD + S + ROWGAP) + S
         cax = fig.add_axes([xcb / W, BOT / H, CB_W / W, (ytop - BOT) / H])
         cb = fig.colorbar(im_shared, cax=cax)

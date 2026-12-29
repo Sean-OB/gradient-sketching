@@ -179,5 +179,5 @@ def test_adamw_decays_by_the_float32_factor():
     p.grad = torch.zeros_like(p)
     opt.step()
     f = anchors.decay_factors(np.array([1e-6]), 0.1)[0]
-    assert f != np.float32(1) and abs(1 - float(f) - 1e-7) > 1e-8  # quantised: 19% more decay
+    assert f != np.float32(1) and abs(1 - float(f) - 1e-7) > 1e-8  # quantized: 19% more decay
     np.testing.assert_array_equal(p.detach().numpy(), before * f)

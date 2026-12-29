@@ -4,7 +4,7 @@
 
 theta_k = P_k theta_0 + A_k with P_k = prod_{t<k} (1 - lr_t wd_t) and A_k the Adam-only displacement
 (decayed sum of -lr upd), whose exact norm is the anchor's adam_displacement. theta_0's exact norm
-and flat sketch come from the first record of the run's optimiser dump (not released; flat_theta,
+and flat sketch come from the first record of the run's optimizer dump (not released; flat_theta,
 sqnorm_theta), which uses the same flat hash as the recorded steps (checked: the cosine of
 consecutive theta sketches is ~1, and we report it). The cosine of theta_0 with A_k is taken from
 the sketches, so it carries sketch noise of order 1/sqrt(4096) = 0.016.

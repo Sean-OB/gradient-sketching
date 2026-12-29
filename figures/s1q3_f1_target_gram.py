@@ -52,7 +52,7 @@ def colours(G):
 
 
 def draw(ax, G, labels, cmap, vmin, vmax, fs_tick=8, fs_cell=7.5, xlabels=True, ylabels=True):
-    """Upper triangle of a target Gram, the same targets on both axes; diagonal greyed out."""
+    """Upper triangle of a target Gram, the same targets on both axes; diagonal grayed out."""
     n = len(labels)
     im = ax.imshow(np.where(np.triu(np.ones((n, n), bool), 1), G, np.nan), cmap=cmap, vmin=vmin,
                    vmax=vmax)

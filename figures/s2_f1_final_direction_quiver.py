@@ -3,7 +3,7 @@
     python -m figures.s2_f1_final_direction_quiver --data data/mini --out results
 
 With u the unit vector from the base model to the final point, the line is progress along u,
-(theta_t - theta_0) . u, normalised to end at 1. The arrows are per-step cosines with u of the
+(theta_t - theta_0) . u, normalized to end at 1. The arrows are per-step cosines with u of the
 displacement direction of the raw gradient (-g) and of the Adam update (-upd), every 40th step,
 on one shared scale of 2.5 y-units per unit cosine. The CSV holds the mean, standard error and
 spread of both cosines over all steps. The offline GRPO trace is not drawn; add it to RUNS to see it.
@@ -48,7 +48,7 @@ def main():
         rows.append([name, ga.mean(), ga.std(ddof=1) / np.sqrt(n), ga.std(), ua.mean(),
                      ua.std(ddof=1) / np.sqrt(n), ua.std(), 1 / np.sqrt(t["g"].shape[1]), n])
     for ax in axes[0]:
-        ax.set_xlabel("optimiser step")
+        ax.set_xlabel("optimizer step")
     axes[0, 0].set_ylabel("displacement along\nthe base-to-final axis")
     fig.legend(handles=[Line2D([], [], color=INK, lw=1.0, label="progress along the final direction"),
                         Line2D([], [], color=BLUE, lw=1.4, label="gradient step alignment"),

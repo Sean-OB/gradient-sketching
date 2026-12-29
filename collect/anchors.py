@@ -2,14 +2,14 @@
 
 AdamW with decoupled weight decay takes theta_k = P_k theta_0 - sum_i (prod_{j>i} f_j) lr_i upd_i,
 where f_i = fl32(1 - lr_i wd_i) is the float32 factor AdamW multiplies the weights by and
-P_k = prod_{i<=k} f_i. The Adam-only displacement after k optimiser steps is therefore
+P_k = prod_{i<=k} f_i. The Adam-only displacement after k optimizer steps is therefore
 ||theta_k - P_k theta_0||, which is what analysis.path_consistency compares a sketched path with.
 It weights step i by prod_{j>i} f_j, which differs from 1 by at most wd * sum(lr): 2e-4 over 2,000
 steps at lr 1e-6 and wd 0.1.
 
     python -m collect.anchors <trace.npz> <base model dir> <export_path>/global_step_<t>/policy ...
 
-Each checkpoint global_step_<t> is taken to follow t * steps_per_batch optimiser steps. The trace is
+Each checkpoint global_step_<t> is taken to follow t * steps_per_batch optimizer steps. The trace is
 rewritten in place with anchors = {str(t): {"optimizer_steps": k, "adam_displacement": ...}}.
 """
 from __future__ import annotations
@@ -67,7 +67,7 @@ def add_anchors(trace_path, base, checkpoints) -> dict:
         t = int(re.search(r"global_step_(\d+)", str(ck)).group(1))
         k = t * per_batch
         if k > trace.steps:
-            raise ValueError(f"{ck}: {k} optimiser steps, but the trace holds {trace.steps}")
+            raise ValueError(f"{ck}: {k} optimizer steps, but the trace holds {trace.steps}")
         P = decay_product(trace["lr"][:k], trace["wd"][:k])
         anchors[str(t)] = {"optimizer_steps": k,
                            "adam_displacement": adam_displacement(theta0, load_weights(ck), P)}

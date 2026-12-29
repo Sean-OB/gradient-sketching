@@ -1,4 +1,4 @@
-"""The positives-only objective: its advantages, its loss normalisation, and its registration."""
+"""The positives-only objective: its advantages, its loss normalization, and its registration."""
 import pytest
 import torch
 

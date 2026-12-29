@@ -5,7 +5,7 @@ For one prompt with a pool T of n rollouts (outcomes c_i, sketched scores phi_i)
     A(b) = E[cos(J(S), J(T \\ S))],    S a uniformly random subset of size b,
 
 where J(S) = (1/|S|) sum_{i in S} (c_i - mean_S c) phi_i is the Dr. GRPO estimate from S alone
-(advantages centred on the subset's own mean, divided by its size). A side whose outcomes are all
+(advantages centered on the subset's own mean, divided by its size). A side whose outcomes are all
 equal has J = 0 exactly. `a_uncond` counts such a draw as cosine 0, `a_cond` averages only over
 draws where both sides are non-degenerate, and `p_nondeg` is the fraction of those, so
 a_uncond = p_nondeg * a_cond.

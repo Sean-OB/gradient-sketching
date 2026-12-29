@@ -1,4 +1,4 @@
-"""Count-sketches of per-trajectory policy gradients and of the optimiser's steps, under FSDP.
+"""Count-sketches of per-trajectory policy gradients and of the optimizer's steps, under FSDP.
 
 probe  At a fixed checkpoint, the score gradient of every sampled trajectory o, by default
        importance-sampling corrected token by token, sum_t w_t grad log pi(o_t) with
@@ -8,7 +8,7 @@ probe  At a fixed checkpoint, the score gradient of every sampled trajectory o, 
        plain score, truncated IS) and exact Grams are optional. One part file is written per
        prompt, holding the cell rows and the rollouts; the parts are assembled into a Cell file and
        a rollout file, which a later probe can re-score under another checkpoint.
-trace  At every optimiser step, the gradient g, g / sqrt(v_hat), the momentum m and the Adam
+trace  At every optimizer step, the gradient g, g / sqrt(v_hat), the momentum m and the Adam
        step m_hat / sqrt(v_hat) are sketched flat and per group, with exact per-group squared
        norms, lr, weight decay and the clipping factor. One part file is written per step; the
        parts are assembled into a Trace file.
@@ -379,7 +379,7 @@ def probe_group(worker, batch: dict):
     """Sketch the score gradients of every trajectory in `batch`, one backward per stream each.
 
     Stream s backpropagates sum_t w_t log pi(o_t) over the loss-mask tokens, a plain sum with no
-    length normalisation, with w_t = token_weights(s, ...) detached. Runs on every rank with the
+    length normalization, with w_t = token_weights(s, ...) detached. Runs on every rank with the
     SAME batch, so FSDP's average over ranks is the gradient itself. With gradsketch.exact_gram
     each rank keeps its float32 shard of the first stream's gradient on the host, for exact_gram.
     Rank 0 returns the per-trajectory arrays and the group layout; the other ranks return None.
@@ -632,7 +632,7 @@ def merge(paths, out) -> Path:
 # ---------------------------------------------------------------- trace
 
 class Tracer:
-    """One part file per optimiser step: flat sketches of g, g / sqrt(v_hat), m and
+    """One part file per optimizer step: flat sketches of g, g / sqrt(v_hat), m and
     m_hat / sqrt(v_hat) under <stream>, per-group sketches under <stream>_grp, exact per-group
     squared norms under sq_<stream>, and lr, wd and clip, the factor min(1, max_norm / ||g||) the
     gradient was scaled by.

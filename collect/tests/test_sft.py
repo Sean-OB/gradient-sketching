@@ -1,4 +1,4 @@
-"""The optimiser trace of an SFT run: its run description, the callback that writes and assembles
+"""The optimizer trace of an SFT run: its run description, the callback that writes and assembles
 it, and the analysis on the result."""
 import json
 from types import SimpleNamespace as N

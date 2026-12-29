@@ -5,7 +5,7 @@ b rollouts is g_S = sum_{i in S} a_i phi_i with
 
     grpo          a_i = c_i - mean_S(c)
     rloo          a_i = c_i - mean_{S minus i}(c)            = b/(b-1) grpo, the same direction
-    minvar        a_i = c_i - sum_S q c / sum_S q,  q = |phi|^2   (variance-minimising baseline)
+    minvar        a_i = c_i - sum_S q c / sum_S q,  q = |phi|^2   (variance-minimizing baseline)
     rloo_minvar   the same weighted mean over S minus i
     fixedv:V      a_i = c_i - V
     pcgrad        grpo split into its success and failure parts; if they conflict each is projected

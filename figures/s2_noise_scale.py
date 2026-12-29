@@ -3,7 +3,7 @@ gradient (analysis.trajectory.noise_scale).
 
     python -m figures.s2_noise_scale --data data/mini --out results
 
-B_simple is in prompts: GRPO centres advantages within each prompt's group, so the prompt is the
+B_simple is in prompts: GRPO centers advantages within each prompt's group, so the prompt is the
 sampling unit; b_simple_rollouts multiplies by the group size. A value is usable with at least three
 window lengths, r2 >= 0.9, a positive slope and online sampling (replayed data is not an iid batch).
 The Adam step `upd` is left out: momentum correlates consecutive steps.

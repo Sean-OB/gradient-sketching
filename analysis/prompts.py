@@ -59,7 +59,7 @@ def v1v_fit(V, r):
 
 
 def binned_median(V, r, width=0.1, min_count=4):
-    """Median of r within pass-rate bins holding at least `min_count` prompts. -> (centres, medians)."""
+    """Median of r within pass-rate bins holding at least `min_count` prompts. -> (centers, medians)."""
     edges = np.linspace(0, 1, int(round(1 / width)) + 1)
     out = [((lo + hi) / 2, np.median(r[(V >= lo) & (V < hi)])) for lo, hi in zip(edges[:-1], edges[1:])
            if ((V >= lo) & (V < hi)).sum() >= min_count]

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# RL on DAPO-Math-17k on one node of 8 GPUs, with the optimiser trace on (trainer.gradsketch.trace).
+# RL on DAPO-Math-17k on one node of 8 GPUs, with the optimizer trace on (trainer.gradsketch.trace).
 # The defaults are the recipe of the paper's traced Qwen3-0.6B and Qwen3-1.7B runs (GRPO, online);
 # collect/README.md lists the settings of every other run.
 # Run from the patched SkyRL checkout:  bash <release>/collect/train.sh [extra key=value overrides]

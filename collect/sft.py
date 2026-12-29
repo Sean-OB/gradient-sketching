@@ -1,8 +1,8 @@
-"""The optimiser trace under SkyRL's SFT trainer (python -m skyrl.train.main_sft gradsketch.trace=true).
+"""The optimizer trace under SkyRL's SFT trainer (python -m skyrl.train.main_sft gradsketch.trace=true).
 
-The trace itself is the RL one: the policy worker's tracer records every optimiser step in
+The trace itself is the RL one: the policy worker's tracer records every optimizer step in
 FSDPStrategy.optimizer_step, which SFT reaches through the same worker. This module adds the SFT run
-description and assembles the trace when training ends. One SFT step is one optimiser step on
+description and assembles the trace when training ends. One SFT step is one optimizer step on
 batch_size sequences.
 """
 import json
@@ -14,7 +14,7 @@ from collect.gradsketch import assemble_trace, trace_dir
 def run_info(c) -> dict:
     """The run description of an SFT trace, from its SFTConfig."""
     o = c.optimizer_config
-    if c.pretokenized_dataset_paths:  # the config is normalised: this or train_datasets is set
+    if c.pretokenized_dataset_paths:  # the config is normalized: this or train_datasets is set
         data = [Path(p).name for p in c.pretokenized_dataset_paths]
         objective = "cross-entropy on the stored loss mask"
     else:

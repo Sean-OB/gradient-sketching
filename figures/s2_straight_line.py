@@ -1,4 +1,4 @@
-"""Straight-line ratio of every run at a matched number of optimiser steps.
+"""Straight-line ratio of every run at a matched number of optimizer steps.
 
     python -m figures.s2_straight_line --data data/mini --out results
 

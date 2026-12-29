@@ -7,7 +7,7 @@ sketching is in `gradsketch.py`; both modes write the formats read by `gradgeom.
 | mode | when | output |
 |---|---|---|
 | probe | at a fixed checkpoint | `cell.npz`: per trajectory, count-sketches of the score gradient (two independent hashes, 1024 buckets per parameter group, or one flat sketch), exact per-group squared norms, prompt id, 0/1 outcome, response length, log pi(o) under the trainer and the sampler; optionally more gradient streams and exact Grams. `rollouts.npz`: the trajectories themselves, which a later probe can re-score under another checkpoint |
-| trace | at every optimiser step of an RL or SFT run | `trace.npz`: sketches of g, g/sqrt(v_hat), m and the Adam step m_hat/sqrt(v_hat), flat and per group, exact per-group squared norms, lr, weight decay and the gradient-clipping factor |
+| trace | at every optimizer step of an RL or SFT run | `trace.npz`: sketches of g, g/sqrt(v_hat), m and the Adam step m_hat/sqrt(v_hat), flat and per group, exact per-group squared norms, lr, weight decay and the gradient-clipping factor |
 
 ## Install
 
@@ -42,9 +42,9 @@ the release on `PYTHONPATH` and export it to the Ray workers.
 
 - `train.sh`: RL, by default the recipe of the paper's long GRPO runs. Qwen3-0.6B-Base, GRPO on
   DAPO-Math-17k (deduplicated, not language-filtered). The batch is 512 prompts x 16 rollouts, taken
-  as 16 optimiser steps of 32 prompts each, and responses are capped at 8192 tokens. Advantages are
+  as 16 optimizer steps of 32 prompts each, and responses are capped at 8192 tokens. Advantages are
   not divided by the group standard deviation. The loss is dual-clip PPO (eps 0.2 / 0.28, c = 10),
-  averaged over the tokens of each optimiser step, with token-level importance sampling (TIS)
+  averaged over the tokens of each optimizer step, with token-level importance sampling (TIS)
   truncated at 2. Sampling is at temperature 1.0 and top-p 1.0. AdamW: lr 1e-6 after 160 warmup
   steps, betas (0.9, 0.999), weight decay 0.1, gradient clipping at 1.0. `LENGTH_PENALTY` (on:
   DAPO's overlong penalty over the last 4096 tokens, plus overlong filtering) and `DYNAMIC_SAMPLING`
@@ -69,7 +69,7 @@ Outputs, under `OUT/gradsketch/`:
     cell.npz   rollouts.npz   trace.npz    the release files, e.g. gradgeom.data.load_cell("cell.npz")
     probe_parts/prompt_<id>.npz            one per prompt (cell rows and rollouts), written when done
     probe_parts/gram.npz                   exact Grams, with trainer.gradsketch.exact_gram
-    trace_parts/step_<t>.npz               one per optimiser step
+    trace_parts/step_<t>.npz               one per optimizer step
     rollouts/step_<t>/                     one per rollout batch of a training run, with CACHE=on
 
 The shards of a probe write to the same `OUT`, and each assembles the parts present when it ends.
@@ -155,7 +155,7 @@ Every training run behind a released trace or checkpoint, as flags of `train.sh`
 node of 8 H100s. `<name>` stands for the `OUT` of the run of that name. The two long runs used
 DAPO's filter, so how many rollout batches their 20 epochs gave depends on the draws;
 `trainer.max_training_steps`, counted in rollout batches, stops a rerun at the released length. The
-released traces hold whole flushes of 25 optimiser steps only, so the 4B traces hold 1,575 of their
+released traces hold whole flushes of 25 optimizer steps only, so the 4B traces hold 1,575 of their
 1,584 steps.
 
 A `_path` trace is its run's trace with `anchors` added (the released files stop at the last
@@ -187,8 +187,8 @@ trainer.micro_forward_batch_size_per_gpu=4 trainer.micro_train_batch_size_per_gp
 DeepMath-103K in the DAPO-Math format (`python -m collect.deepmath <DeepMath>`, from the release
 root, rebuilds the exact 101,877 prompts), 8 rollouts per prompt, a symmetric clip of 0.2, the
 reward exactly +-1 (no length penalty, no filter) and seed 43; the rest is `train.sh`'s. A rollout
-batch is 512 prompts x 8, taken as 16 optimiser steps of 32 prompts, so checkpoint 200 follows 3,200
-optimiser steps. The base cells are the base models. The 1.7B and Llama runs sampled with an fp8 KV
+batch is 512 prompts x 8, taken as 16 optimizer steps of 32 prompts, so checkpoint 200 follows 3,200
+optimizer steps. The base cells are the base models. The 1.7B and Llama runs sampled with an fp8 KV
 cache. The Llama run's reward read `\dfrac` and `\tfrac` as `\frac` (the `aime_frac` environment of
 `envs.py`), since DeepMath writes most fractions as `\dfrac` and the verifier compares strings. The
 Qwen3-4B checkpoint 21 of the staleness pair continued the 4B run from checkpoint 20 for one rollout
@@ -197,7 +197,7 @@ prompt, clip, length penalty and filter.
 
 The two cells of a column of the 4B grid see identical data: an offline cell replays its online
 counterpart's cache, every rollout exactly once, in a shuffled order of whole groups (seed 42). The
-replay trains with the online cell's batch and optimiser-step structure, from the same base model;
+replay trains with the online cell's batch and optimizer-step structure, from the same base model;
 the prompts the trainer requests only set the batch size. Neither importance correction applies to
 replayed rollouts: the staleness of the cache (the replaying policy against the policy that sampled
 it) is not corrected, and neither is the sampler-trainer mismatch that TIS corrects online, since
@@ -241,7 +241,7 @@ The SFT trainer takes the same switches as `gradsketch.*`; only `trace` applies 
 - Groups: `embed`, `layer_<i>.attn`, `layer_<i>.mlp`, `layer_<i>.norm`, `final_norm`, `lm_head`, in
   model order. The manifest lists them with their bucket and global parameter counts.
 - Probe: one forward and backward pass per trajectory and stream, of sum_t w_t log pi(o_t) over the
-  response tokens. The sum is plain, with no length or loss-reduction normalisation. The weight is
+  response tokens. The sum is plain, with no length or loss-reduction normalization. The weight is
   w_t = 1 for `raw`, w_t = exp(log pi(o_t) - log pi_sampler(o_t)) for `is`, with the log-ratio
   clamped at +-20, and min(that, `is_clip`) for `tis`, all detached. The sketch holds +grad (a score
   gradient, not a loss gradient) at the sampling temperature. The first stream goes to `sketch`,
@@ -284,7 +284,7 @@ The SFT trainer takes the same switches as `gradsketch.*`; only `trace` applies 
 - Positives only (`objectives.py`, registered as the advantage estimator `positives`): advantage 1
   on every response token of a rollout with reward > 0, 0 on the others, with no group baseline. Its
   loss reduction `positive_token_mean` divides by the number of tokens with a nonzero advantage in
-  each optimiser step, where `token_mean` would divide by all tokens and make the step size follow
+  each optimizer step, where `token_mean` would divide by all tokens and make the step size follow
   the batch's pass rate. The PPO loss, clipping and TIS are those of GRPO.
 - Rollout cache and replay (`replay.py`, through the entry point `main.py`): the cache holds each
   batch the trainer trains on, after DAPO's filter and before its reward shaping (which a replay

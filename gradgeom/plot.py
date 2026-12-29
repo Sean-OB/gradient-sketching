@@ -20,7 +20,7 @@ plt.rcParams.update({
 })
 
 WIDTH = 5.5                                                 # inches, one text column
-BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"        # the only categorical colours
+BLUE, ORANGE, AQUA = "#2a78d6", "#eb6834", "#1baf7a"        # the only categorical colors
 GREY, INK = "#7a7974", "#1a1a19"
 RAMP = ["#86b6ef", "#5598e7", "#2a78d6", "#1c5cab", "#0d366b"]   # ordered series, light to dark
 DIVERGING = ("#d03b3b", "#f0efec", "#1c5cab")                  # negative, zero, positive

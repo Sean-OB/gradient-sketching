@@ -3,7 +3,7 @@
 Sean O'Brien, Miguel Romero-Calvo, Soham Dan, Ying Liu and Daniel Zhang
 
 Code and a small dataset for the paper. Every analysis in the paper runs from a count-sketch of each
-trajectory's gradient, or of each optimiser step, collected during RL fine-tuning. A few thousand
+trajectory's gradient, or of each optimizer step, collected during RL fine-tuning. A few thousand
 numbers stand in for billions.
 
 ```
@@ -56,7 +56,7 @@ paper's numbers (see Reproducing the paper).
 
 1. **Collect** (`collect/`). Train on SkyRL (online GRPO, and positives-only training online or from an
    offline replay buffer) with the
-   optimiser trace on, and probe checkpoints: many rollouts per prompt, each rollout's score
+   optimizer trace on, and probe checkpoints: many rollouts per prompt, each rollout's score
    gradient count-sketched per parameter group. Outputs are cells and traces in the format below.
    `collect/README.md` has a patch against upstream SkyRL, the recipe of every run and cell, and the
    paper's prompt sets.
@@ -202,7 +202,7 @@ From scratch, in three steps:
    `collect/README.md`: validation, depth and breadth cells (the staleness cells serve analyses not
    in the paper), under the file names the
    figure scripts read.
-3. **Analyse**: `bash scripts/run_all.sh <data root> <out dir>`. The data root holds `s0/`,
+3. **Analyze**: `bash scripts/run_all.sh <data root> <out dir>`. The data root holds `s0/`,
    `traces/` and `cells/` like `data/mini/`, and the scripts run on it unchanged.
 
 Every command runs on one node of 8 GPUs. The validation cells and the traced runs take hours; the

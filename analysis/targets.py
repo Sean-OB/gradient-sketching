@@ -13,7 +13,7 @@ contributes nothing to any group-baselined target:
     neg_grpo     -(1 - c) V / n                      GRPO's term on the failures
     passk:k      (1 - V)^(k-1) (c - V) / n           REINFORCE on 1 - (1 - p)^k
     allk:k       V^(k-1) (c - V) / n                 REINFORCE on p^k
-    grpo_std     (c - V) / (n sqrt(V (1 - V)))       GRPO with std normalisation
+    grpo_std     (c - V) / (n sqrt(V (1 - V)))       GRPO with std normalization
     maxrl:T      (1 - (1 - V)^T) / V (c - V) / n     MaxRL truncated at T; T = inf is log p
 
 With mu_S, mu_F the success and failure mean scores and phibar = V mu_S + (1 - V) mu_F, these hold

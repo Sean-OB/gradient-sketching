@@ -1,6 +1,6 @@
 """Does a sketched trajectory recover how far the run actually moved?
 
-With m_i the Adam step at optimiser step i, ||sum_i m_i||^2 = sum_ij ||m_i|| ||m_j|| cos(m_i, m_j).
+With m_i the Adam step at optimizer step i, ||sum_i m_i||^2 = sum_ij ||m_i|| ||m_j|| cos(m_i, m_j).
 The step norms are recorded exactly, so an estimator only supplies the angles: rescale each
 sketched step to its exact length and add them up. J_path compares the result with the exact
 Adam-only displacement, taken from checkpoints and corrected for decoupled weight decay, which the
@@ -8,7 +8,7 @@ recorded steps do not contain.
 
 Narrower widths are drawn by permuting a group's buckets before folding, which gives a different
 but equally valid count-sketch; the spread over draws is the band. At the stored width the fold is
-the identity, so that point is a single realisation.
+the identity, so that point is a single realization.
 """
 from __future__ import annotations
 

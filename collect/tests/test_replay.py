@@ -172,7 +172,7 @@ def test_evaluation_goes_to_the_real_generator(tmp_path):
 
 def test_replayed_groups_get_their_cached_grpo_advantages(tmp_path):
     """The trainer groups rows by the uids of the prompts it requested; replayed blocks must then be
-    centred within the cached group they came from."""
+    centered within the cached group they came from."""
     torch = pytest.importorskip("torch")
     ppo = pytest.importorskip("skyrl.backends.skyrl_train.utils.ppo_utils")
     written = cache(tmp_path)

@@ -1,5 +1,5 @@
 """S1-Q4 appendix: the allocation surface on every cell -- fixed-budget slices (breadth and depth
-grids), the surfaces themselves, and the best rollouts per prompt for every realised budget with
+grids), the surfaces themselves, and the best rollouts per prompt for every realized budget with
 whether that optimum is interior or censored at an edge of its budget line (alloc_optima).
 
     python -m figures.s1q4_appendix --data data/mini --out results [--designs 500]
