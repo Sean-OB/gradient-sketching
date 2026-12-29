@@ -5,7 +5,7 @@
 Reuses the released functions with their defaults:
   analysis.noise_scale.prompt_noise / predicted_crossing      (B_q per prompt)
   analysis.reliability.prompt_curve, budget_grid, estimand-style drop of b = n/2, crossing
-  analysis.targets.build (seed 0), weights                      (Tables 16, 17; maxrl:15 added)
+  analysis.targets.build (seed 0), weights                      (Table 16, Figure 14; maxrl:15 added)
   analysis.targets.cross_half semantics (seed 0), per-split values recorded
 Per-prompt Grams (float64) are cached under <outdir>/grams.npy for later items.
 """
@@ -139,14 +139,14 @@ def main():
     if a.skip_targets:
         return
 
-    # ---- targets.build (Tables 16/17), with maxrl:15 added ----
+    # ---- targets.build (Table 16, Figure 14), with maxrl:15 added ----
     names = list(T.NAMES) + ["maxrl:15"]
     r = T.build(cell, names=names)
     np.savez(out / "targets_build.npz", names=np.array(names), G=r["G"], norms=r["norms"],
              reliability=r["reliability"], V=r["V"], depth=r["depth"])
     log("build done")
 
-    # ---- cross_half, nsplit=32, all pairs among the Table 17/19 + Fig. 4 targets, plus maxrl:15 ----
+    # ---- cross_half, nsplit=32, all pairs among the targets of Figures 4, 14 and 15, plus maxrl:15 (Table 17) ----
     tnames = sorted(set(AGREE) | {"maxrl:15"})
     pairs = list(combinations(tnames, 2))
     Vpop = float(np.mean(cell["correct"]))

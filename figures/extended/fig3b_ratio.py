@@ -3,8 +3,8 @@
 Median over the eight model-checkpoint pairs (Qwen3-0.6B/1.7B/4B base and step 200, Llama-3.1-8B
 base and step 90) of the ratio E[cos] under Neyman allocation / E[cos] under uniform allocation, for
 oracle pass rates and for the two-stage pilot rule (half the budget uniform, the rest by the pilot
-estimate). Shaded: range over the eight pairs. Source: allocation_gain.csv, source = matched (the
-values of the former table in Figure 3(b)), budgets 1,024-16,384.
+estimate). Shaded: range over the eight pairs. Source: allocation_gain.csv, source = matched,
+budgets 1,024-16,384.
 
 Usage, from the repository root: python figures/extended/fig3b_ratio.py OUT_DIR
 """

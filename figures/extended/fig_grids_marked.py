@@ -124,7 +124,8 @@ grid(load("s1q3_f4_grid.csv"), T15, "s1q3_f4_grid_marked", 0.25, 0.55, 0.5, 6.8,
 
 
 def grid_wide(pair, targets, name, cell_in, left, bottom, fs, boxes=()):
-    """Two rows (base, final) by four columns (models), as in the original Figure 15."""
+    """Two rows (base, final) by four columns (models): the layout of Figure 15. It overwrites the
+    four-row version of s1q3_f4_grid_marked written above."""
     n = len(targets)
     P = n * cell_in
     gapx, gapy, top, right = 0.16, 0.30, 0.42, 0.95

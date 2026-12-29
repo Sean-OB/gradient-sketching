@@ -2,7 +2,8 @@
 raw gradient, so the label is dropped there; appendix figures keep it). Runs the pipeline's own plotting code with
 P.geometry_label disabled and the output redirected to out/, then (--install) copies over the canonical files:
   s1q4_f1_alloc_slices_print  (Fig. 3, left)   from s1q4_f1_alloc_slices.plot_print()
-  s1q3_objectives_print       (Fig. 4)         from s1q3_objectives_print.plot()
+  s1q3_objectives_print       (Fig. 4 before marking; figures/extended/fig4_marked.py draws the published one)
+                                               from s1q3_objectives_print.plot()
 Fig. 2 (s1q2_f1_row_tight) is redrawn by its own script with --nolabel.
 """
 import os

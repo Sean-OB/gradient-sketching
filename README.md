@@ -10,7 +10,7 @@ numbers stand in for billions.
 gradgeom/    the core: count-sketch, cosine matrices, J_Gram, the data format, figure style
 analysis/    one module per question (below); analysis/extended/ for the additional checks
 figures/     one script per group of paper figures; each writes PNGs and the CSVs behind them;
-             figures/extended/ for three figures redrawn for the final version
+             figures/extended/ for Figures 3(b), 4, 14 and 15
 collect/     collection on SkyRL: a sketching module and a small patch against upstream SkyRL
 data/mini/   a reduced dataset, enough to run every analysis end to end
 paper/       the paper's exact figures and tables, the data behind each, and the scripts that drew them
@@ -140,13 +140,13 @@ Kept in the code, but not part of the paper; `scripts/run_all.sh` skips the figu
 ## Extended analyses
 
 `analysis/extended/` holds the scripts behind the paper's additional checks, `figures/extended/` the
-scripts of three figures redrawn for the final version, and `paper/data/extended/` their outputs at
-full scale. They need the `extended` extra (`pip install -e ".[extended]"`) and run from the
-repository root. Most of them read the full-scale caches, the raw probe cells or the training-log
-exports, which are not in this repository; the CSVs below are their outputs. The three figure scripts
-and `decay_null_shift.py` run on the shipped CSVs, and `cellpass.py` and `finite_group.py` also run on
-a cell of `data/mini/` (with different numbers). `traj_nulls.py` needs a full trace: it reads the
-`g_v` stream (g / sqrt(v_hat)), which the traces in `data/mini/traces/` do not carry.
+scripts that draw Figures 3(b), 4, 14 and 15, and `paper/data/extended/` their outputs at full scale.
+They need the `extended` extra (`pip install -e ".[extended]"`) and run from the repository root. Most
+of them read the full-scale caches, the raw probe cells or the training-log exports, which are not in
+this repository; the CSVs below are their outputs. The three figure scripts and `decay_null_shift.py`
+run on the shipped CSVs, and `cellpass.py` and `finite_group.py` also run on a cell of `data/mini/`
+(with different numbers). `traj_nulls.py` needs a full trace: it reads the `g_v` stream (g /
+sqrt(v_hat)), which the traces in `data/mini/traces/` do not carry.
 
 Paper locations follow the paper's numbering; scripts are in `analysis/extended/` unless a path is
 given. "None" marks a file that no script in this repository produces.
@@ -156,7 +156,7 @@ given. "None" marks a file that no script in this repository produces.
 | `s1q4_f1_neyman_ratio.csv` | Neyman over uniform allocation at the same total budget | Figure 3(b) | `figures/extended/fig3b_ratio.py` |
 | (`../s1q3_objectives_print.csv`, `../s1q3_f2_grid.csv`) | cosines between objectives, split-half reliability on the diagonal, unreliable objectives hatched | Figure 4 | `figures/extended/fig4_marked.py` |
 | (`../s1q3_f1_grid.csv`, `../s1q3_f4_grid.csv`, `../s1q3_f2_grid.csv`) | the same for every model and checkpoint | Figures 14 and 15 | `figures/extended/fig_grids_marked.py` |
-| `item_0_1_sanity.csv` | published values recomputed from the full-scale cells with the released functions | check, not in the paper | `cellpass.py`, `aggregate.py` |
+| `item_0_1_sanity.csv` | published values recomputed from the full-scale cells with the released functions; its "Table 17" rows check `../s1q3_f1_grid.csv`, the data of Figure 14 | check, not in the paper | `cellpass.py`, `aggregate.py` |
 | `item_1_1_*.csv`, `item_1_x_release_prompt_id_map.csv` | the probe prompts are DeepMath-103K rows of the probed runs' training file; released prompt ids against prompt-file rows | Table 3, Appendix B.2 | none |
 | `item_1_4_cells.csv` | the full-scale cells: prompts, rollouts, stream, sketch layout | Table 3, Appendix C.1 | `logp_stream.py` |
 | `item_2_1_noise_scale.csv`, `item_2_2_median_uncertainty.csv`, `item_2_4_unresolved_lower_bound.csv` | median noise scale, its 95% interval, unresolved prompts and lower bounds on their noise scale | Table 8, Appendix D.1 | `cellpass.py`, `aggregate.py` |

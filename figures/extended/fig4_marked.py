@@ -1,12 +1,8 @@
 """Figure 4 with split-half reliabilities on the diagonal and low-reliability cells hatched.
 
 Values: the published same-rollout cosines (s1q3_objectives_print.csv). Diagonal: each objective's
-split-half reliability from Table 18's split (s1q3_f2_grid.csv). Hatched: an objective below 0.2.
-(Earlier version of this script drew noise-corrected values.)
-
-Corrected cosine = cross-half cosine / sqrt(rel_x * rel_y), from item_4_3_crosshalf.csv
-(32 random half splits). The diagonal shows each target's split-half reliability.
-Cells where either target has reliability below 0.2 are hatched.
+split-half reliability from Table 16's split (s1q3_f2_grid.csv). Hatched: a cell that involves an
+objective below 0.2. Noise-corrected cosines are in Table 17 (item_4_3_crosshalf.csv).
 
 Usage, from the repository root: python figures/extended/fig4_marked.py OUT_DIR [CELL]
 """
